@@ -1,0 +1,1211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="shortcut icon" href="dist/images/logo/favicon.ico">
+    <title>Exsit - Software, SaaS & Startup HTML5 Template</title>
+    <meta name="description" content="Bootstrap Responsive Admin Web Dashboard HTML5 Template">
+    <meta name="keywords" content="html, css, bootstrap, admin template, dashboard, saas, software, responsive">
+    <meta name="author" content="Your Name or Company">
+    <meta name="theme-color" content="#ffffff">
+    <!-- MAIN CSS -->
+    <link rel="stylesheet" href="dist/main.css" />
+</head>
+
+<body>
+    <!-- preloader -->
+    <div class="preloader fixed inset-0 z-[9999999999] bg-white flex items-center justify-center">
+        <div class="loading-container relative w-16 h-16 rounded-full mx-auto my-10">
+            <div class="loading w-full h-full rounded-full border-2 border-transparent border-t-[#4e2fda] border-b-[#4e2fda] animate-rotate-loading origin-center transition-all duration-500 ease-in-out"></div>
+        </div>
+    </div>
+    <!-- preloader -->
+    <div id="page" class="font-dm bg-gray-950">
+        <!-- search wrap -->
+        <div class="search-wrap w-full md:py-6 py-4 fixed top-0 left-0 z-40 bg-white -translate-y-full pointer-events-none border-b border-gray-300 shadow-[0_4px_80px_rgba(0,0,0,0.1)] transition-transform duration-400 ease-in-out">
+            <div class="max-w-screen-xl mx-auto px-3 sm:px-6 md:px-14 lg:px-14 xl:px-18 2xl:px-3 pb-0">
+                <div class="flex flex-row w-full">
+                <input type="text" placeholder="Search everythings..." class="form-control-lg h-full border-0 shadow-none text-xl pl-0 flex-1 focus:outline-none" />
+                <button class="btn btn-lg text-gray-900 border-0" id="close-search" aria-label="search">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="35" height="35" fill="currentColor" class="bi bi-x" viewBox="0 0 16 16"> <path d="M4.646 4.646a.5.5 0 0 1 .708 0L8 7.293l2.646-2.647a.5.5 0 0 1 .708.708L8.707 8l2.647 2.646a.5.5 0 0 1-.708.708L8 8.707l-2.646 2.647a.5.5 0 0 1-.708-.708L7.293 8 4.646 5.354a.5.5 0 0 1 0-.708" /> </svg>
+                </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- arrow icon -->
+        <div class="arrow-round">
+            <div class="arrow-round-wrap primary">
+                <svg class="arrow-circle svg-content text-white" width="100%" height="100%" viewBox="-1 -1 102 102">
+                    <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98" />
+                </svg>
+                <div class="arrow-svg">
+                    <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" >
+                        <polyline points="18 15 12 9 6 15" />
+                    </svg>
+                </div>
+            </div>
+        </div>
+        <!-- header wrap -->
+        <header class="header-wrapper group w-full py-0 bg-transparent z-20 transition-all duration-300 ease-in-out top-0 fixed">
+            <div class="menu-overlay"></div>
+            <div class="max-w-screen-xl mx-auto px-3 sm:px-6 md:px-14 lg:px-14 xl:px-18 2xl:px-3 pb-0">
+                <nav class="flex items-center justify-between w-full relative">
+                    <!-- Logo -->
+                    <a class="hidden group-[.scroll-header]:flex dark:!hidden items-center lg:py-2 py-3 mr-5" href="index.html">
+                        <img src="dist/images/logo/logo-cyan.png" alt="logo" class="lg:h-10 h-9" loading="eager">
+                    </a>
+                    <!-- Logo (light version) -->
+                    <a class="flex group-[.scroll-header]:hidden dark:!block items-center lg:py-2 py-3 mr-5" href="index.html">
+                        <img src="dist/images/logo/logo-cyan-white.png" alt="logo" class="lg:h-10 h-9" loading="eager">
+                    </a>
+                    <!-- Menu -->
+                    <div class="menu-block ">
+                        <div class="flex items-center justify-between lg:hidden">
+                            <a href="#" class="logo-sub">
+                                <img src="dist/images/logo/logo-cyan.png" alt="logo" loading="lazy" class="h-8">
+                            </a>
+                            <div class="menu-close">
+                                <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1">
+                                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                                </svg>
+                            </div>
+                        </div>
+                        <ul class="flex flex-col lg:flex-row lg:gap-6 gap-1 lg:font-medium font-medium text-[17px] text-white group-[.scroll-header]:text-gray-900">
+                            <li class="relative group/group-dropdown nav-item-has-children">
+                                <a href="#" class="flex items-center lg:justify-normal justify-between gap-1 lg:py-8 py-2">Demo
+                                    <svg width="18" height="18" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24">
+                                        <polyline points="6 9 12 15 18 9" />
+                                    </svg>
+                                </a>
+                                <!-- Dropdown Menu -->
+                                <ul class="lg:absolute relative lg:top-full left-0 lg:py-3 lg:w-56 w-full bg-white lg:shadow-xs rounded-lg hidden lg:group-hover/group-dropdown:block sub-menu text-base space-y-3 lg:space-y-0 lg:mt-0 mt-3 lg:mb-0 mb-3 text-gray-900">
+                                    <li><a href="home-one.html" class="block font-medium px-4 lg:py-2 hover:translate-x-2 duration-300 transition">Tech Agency</a></li>
+                                    <li><a href="home-two.html" class="block font-medium px-4 lg:py-2 hover:translate-x-2 duration-300 transition">Startup Home</a></li>
+                                    <li><a href="home-three.html" class="block font-medium px-4 lg:py-2 hover:translate-x-2 duration-300 transition">Software Company</a></li>
+                                    <li><a href="home-four.html" class="block font-medium px-4 lg:py-2 hover:translate-x-2 duration-300 transition">Digital Agency</a></li>
+                                    <li><a href="home-five.html" class="block font-medium px-4 lg:py-2 hover:translate-x-2 duration-300 transition">Tech Company</a></li>
+                                    <li><a href="home-six.html" class="block font-medium px-4 lg:py-2 hover:translate-x-2 duration-300 transition">Cloud Service</a></li>
+                                    <li><a href="home-seven.html" class="block font-medium px-4 lg:py-2 hover:translate-x-2 duration-300 transition">Data Analytic</a></li>
+                                    <li><a href="home-eight.html" class="block font-medium px-4 lg:py-2 hover:translate-x-2 duration-300 transition">FinTech Company</a></li>
+                                </ul>
+                            </li>
+                            <li class="static group/group-mega nav-item-has-mega-menu">
+                                <a href="#" class="hidden items-center lg:justify-normal justify-between gap-1 lg:py-8 py-2 lg:flex">
+                                    Pages
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                        <polyline points="6 9 12 15 18 9"></polyline>
+                                    </svg>
+                                </a>
+
+                                <div class="lg:absolute relative lg:top-full left-0 w-full rounded-lg lg:bg-white lg:shadow-xs z-50 lg:hidden lg:group-hover/group-mega:block mega-menu">
+                                    <div class="grid grid-cols-1 md:grid-cols-1 lg:grid-cols-5 lg:gap-6 gap-1 lg:p-6 p-0 text-base font-medium text-gray-900">
+                                        <!-- Blog Pages -->
+                                        <div>
+                                            <span class="cursor-pointer flex items-center lg:justify-normal justify-between lg:font-semibold font-medium text-gray-900 lg:py-0 py-2 lg:text-base text-[17px] lg:mb-2 mega-menu-header">
+                                                Blog Pages
+                                                <svg class="w-4 h-4 lg:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                                </svg>
+                                            </span>
+                                            <ul class="lg:space-y-2 space-y-3 lg:mt-5 mt-2 lg:pl-0 pl-4 mega-menu-sub lg:block hidden lg:mb-0 mb-3">
+                                                <li><a href="blog-1.html" class="hover:translate-x-2 duration-300 transition flex">Blog One</a></li>
+                                                <li><a href="blog-2.html" class="hover:translate-x-2 duration-300 transition flex">Blog Two</a></li>
+                                                <li><a href="blog-3.html" class="hover:translate-x-2 duration-300 transition flex">Blog Three</a></li>
+                                                <li><a href="single-blog-1.html" class="hover:translate-x-2 duration-300 transition flex">Single Blog</a></li>
+                                                <li><a href="single-blog-2.html" class="hover:translate-x-2 duration-300 transition flex">Single Blog v2</a></li>
+                                                <li><a href="terms.html" class="hover:translate-x-2 duration-300 transition flex">Terms of service</a></li>
+                                                <li><a href="privacy.html" class="hover:translate-x-2 duration-300 transition flex">Privacy policy</a></li>
+                                            </ul>
+                                        </div>
+
+                                        <!-- Special Pages -->
+                                        <div>
+                                            <span class="cursor-pointer flex items-center lg:justify-normal justify-between lg:font-semibold font-medium text-gray-900 lg:py-0 py-2 lg:text-base text-[17px] lg:mb-2 mega-menu-header">
+                                                Special Pages
+                                                <svg class="w-4 h-4 lg:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                                </svg>
+                                            </span>
+                                            <ul class="lg:space-y-2 space-y-3 lg:mt-5 mt-2 lg:pl-0 pl-4 mega-menu-sub lg:block hidden lg:mb-0 mb-3">
+                                                <li><a href="about.html" class="hover:translate-x-2 duration-300 transition flex">About</a></li>
+                                                <li><a href="about-2.html" class="hover:translate-x-2 duration-300 transition flex">About v2</a></li>
+                                                <li><a href="pricing.html" class="hover:translate-x-2 duration-300 transition flex">Pricing</a></li>
+                                                <li><a href="pricing-2.html" class="hover:translate-x-2 duration-300 transition flex">Pricing v2</a></li>
+                                                <li><a href="team.html" class="hover:translate-x-2 duration-300 transition flex">Team</a></li>
+                                                <li><a href="contact.html" class="hover:translate-x-2 duration-300 transition flex">Contact</a></li>
+                                                <li><a href="contact-v2.html" class="hover:translate-x-2 duration-300 transition flex">Contact v2</a></li>
+                                                <li><a href="changelog.html" class="hover:translate-x-2 duration-300 transition flex">Changelog</a></li>
+                                            </ul>
+                                        </div>
+
+                                        <!-- Shop Pages -->
+                                        <div>
+                                            <span class="cursor-pointer flex items-center lg:justify-normal justify-between lg:font-semibold font-medium text-gray-900 lg:py-0 py-2 lg:text-base text-[17px] lg:mb-2 mega-menu-header">
+                                                Shop Pages
+                                                <svg class="w-4 h-4 lg:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                                </svg>
+                                            </span>
+                                            <ul class="lg:space-y-2 space-y-3 lg:mt-5 mt-2 lg:pl-0 pl-4 mega-menu-sub lg:block hidden lg:mb-0 mb-3">
+                                                <li><a href="shop-1.html" class="hover:translate-x-2 duration-300 transition flex">Shop One</a></li>
+                                                <li><a href="shop-2.html" class="hover:translate-x-2 duration-300 transition flex">Shop Two</a></li>
+                                                <li><a href="single-product-1.html" class="hover:translate-x-2 duration-300 transition flex">Single Product</a></li>
+                                                <li><a href="single-product-2.html" class="hover:translate-x-2 duration-300 transition flex">Single Product v2</a></li>
+                                                <li><a href="cart.html" class="hover:translate-x-2 duration-300 transition flex">Cart</a></li>
+                                                <li><a href="cart-v2.html" class="hover:translate-x-2 duration-300 transition flex">Cart v2</a></li>
+                                                <li><a href="checkout.html" class="hover:translate-x-2 duration-300 transition flex">Checkout</a></li>
+                                                <li><a href="checkout-v2.html" class="hover:translate-x-2 duration-300 transition flex">Checkout v2</a></li>
+                                            </ul>
+                                        </div>
+
+                                        <!-- Other Pages -->
+                                        <div>
+                                            <span class="cursor-pointer flex items-center lg:justify-normal justify-between lg:font-semibold font-medium text-gray-900 lg:py-0 py-2 lg:text-base text-[17px] lg:mb-2 mega-menu-header">
+                                                Other Pages
+                                                <svg class="w-4 h-4 lg:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                                </svg>
+                                            </span>
+                                            <ul class="lg:space-y-2 space-y-3 lg:mt-5 mt-2 lg:pl-0 pl-4 mega-menu-sub lg:block hidden lg:mb-0 mb-3">
+                                                <li><a href="signin.html" class="hover:translate-x-2 duration-300 transition flex">Sign in</a></li>
+                                                <li><a href="login.html" class="hover:translate-x-2 duration-300 transition flex">Sign in v2</a></li>
+                                                <li><a href="signup.html" class="hover:translate-x-2 duration-300 transition flex">Sign up</a></li>
+                                                <li><a href="register.html" class="hover:translate-x-2 duration-300 transition flex">Sign up v2</a></li>
+                                                <li><a href="reset-password.html" class="hover:translate-x-2 duration-300 transition flex">Reset password</a></li>
+                                                <li><a href="forgot-password.html" class="hover:translate-x-2 duration-300 transition flex">Reset password v2</a></li>
+                                                <li><a href="404.html" class="hover:translate-x-2 duration-300 transition flex">404 Page</a></li>
+                                                <li><a href="coming-soon.html" class="hover:translate-x-2 duration-300 transition flex">Coming Soon</a></li>
+                                            </ul>
+                                        </div>
+
+                                        <!-- Banner -->
+                                        <div class="hidden lg:flex flex-col justify-between bg-blue-50 rounded-xl p-6">
+                                            <div>
+                                                <h4 class="text-xs font-semibold text-gray-900 uppercase tracking-widest mb-4">Explore more</h4>
+                                                <img src="dist/images/menu-right-banner-1.webp" alt="banner" class="my-3" loading="lazy">
+                                            </div>
+                                            <a href="blog-1.html" class="text-cyan-500 hover:translate-x-2 duration-300 transition font-medium inline-flex items-center gap-1 text-base">
+                                            See more content
+                                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                                <line x1="7" y1="17" x2="17" y2="7"></line>
+                                                <polyline points="7 7 17 7 17 17"></polyline>
+                                            </svg>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                            <li><a class="flex items-center lg:justify-normal justify-between gap-1 lg:py-8 py-2" href="service.html">Service</a></li>
+                            <li><a class="flex items-center lg:justify-normal justify-between gap-1 lg:py-8 py-2" href="about.html">About</a></li>
+                            <li><a class="flex items-center lg:justify-normal justify-between gap-1 lg:py-8 py-2" href="contact.html">Contact</a></li>
+                        </ul>
+                        <div class="mt-auto flex flex-col lg:hidden">
+                            <a href="register.html" class="flex items-center justify-center gap-3 px-6 py-3 text-white bg-cyan-500 rounded-md text-sm font-medium hover:bg-cyan-600 transition-all duration-200 "><span>Register</span></a>
+                        </div>
+                    </div>
+                    
+                    <!-- Right icon -->
+                    <div class="flex items-center space-x-4">
+                        <button aria-label="search" class="text-gray-700 p-0" id="search-btn">
+                            <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="text-white group-[.scroll-header]:text-gray-900"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                        </button>
+                        <!-- Dark Mode Switch -->
+                        <button id="dark-switch" aria-label="Toggle dark mode" class="flex items-center gap-2 bg-gray-100 rounded-full px-4 py-2 text-sm font-medium transition-colors duration-200 text-gray-800 dark:text-gray-100 dark:bg-gray-800">
+                            <div class="flex items-center gap-2 dark:hidden">
+                                <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                                <span>Dark</span>
+                            </div>
+                            <div class="flex items-center gap-2 hidden dark:flex">
+                                <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                                <span>Light</span>
+                            </div>
+                        </button>
+                        <a href="register.html" class="md:flex hidden items-center justify-center gap-3 px-6 py-3 text-gray-900 bg-cyan-500 rounded-md text-sm font-medium hover:bg-cyan-600 transition-all duration-200 "><span>Register</span></a>
+                        <button aria-label="menu" class="mobile-menu-trigger px-0 text-white group-[.scroll-header]:text-gray-900 flex lg:hidden">
+                            <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" ><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+                        </button>
+                    </div>
+                </nav>
+            </div>
+        </header>
+        <!-- header wrap -->
+        <!-- banner wrap -->
+        <div class="banner-wrap items-center justify-center relative flex overflow-hidden h-[96vh] bg-home-eight-hero lg:pt-24 pt-12 bg-center bg-cover">
+            <div class="max-w-screen-xl w-full px-3 sm:px-6 md:px-14 lg:px-14 xl:px-18 2xl:px-3 flex">
+                <div class="lg:w-6/12 w-full">
+                    <div class="w-full flex flex-col">
+                        <div class="flex flex-row">
+                            <div class="flex flex-row gap-2 py-1 px-5 rounded-full w-auto" style="background: rgba(255, 255, 255, 0.2);">
+                                <div class="flex flex-row gap-1 my-1">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-star-fill text-orange-500" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"></path>
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-star-fill text-orange-500" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"></path>
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-star-fill text-orange-500" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"></path>
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-star-fill text-orange-500" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"></path>
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-star-fill text-gray-200" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"></path>
+                                    </svg>
+                                </div>
+                                <h5 class="text-white font-medium text-sm pt-1">4.5 { 2.3k + Reviews }</h5>
+                            </div>
+                        </div>
+
+                        <h1 class="text-white font-normal 2xl:text-7xl xl:text-6xl lg:text-5xl text-5xl mt-2 mb-3 py-4" data-aos="fade-up" data-aos-duration="400">
+                            Make a stunning personal business Grow 
+                            <div class="relative inline-block h-[1.25em] overflow-hidden align-middle [mask-image:linear-gradient(transparent,white,white,white,transparent)] [mask-type:luminance] ms-0">
+                                <ul class="m-0 p-0 list-none animate-wordSlider flex flex-col">
+                                    <li class="leading-[1.1em] text-left">potential</li>
+                                    <li class="leading-[1.1em] text-left">career</li>
+                                    <li class="leading-[1.1em] text-left">profits</li>
+                                    <li class="leading-[1.1em] text-left">potential</li>
+                                </ul>
+                            </div>
+                        </h1>
+                        <p class="font-normal text-white/90 text-lg xl:pr-12" data-aos="fade-up" data-aos-duration="500">Unlock actionable and timely and financial insights with advanced financial reporting for increased visibility. Empowering executives to make informed, timely decisions.</p>
+                        <!-- cta btn -->
+                        <div class="flex flex-col sm:flex-row gap-2 sm:gap-3 pt-8 pb-3">
+                            <a href="pricing-2.html" data-aos="zoom-in" data-aos-duration="400" class="flex items-center justify-center gap-3 px-6 py-4 text-gray-900 bg-cyan-500 rounded-md text-base font-medium hover:bg-cyan-600 transition-all duration-200 ">
+                            <span>Start trial for 14 days</span>
+                                <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="text-gray-900">
+                                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                                    <polyline points="7 7 17 7 17 17"></polyline>
+                                </svg>
+                            </a>
+
+                            <a href="about.html" data-aos="zoom-in" data-aos-duration="600" class="px-6 py-4 text-center text-gray-900 bg-gray-100 rounded-md text-base font-medium hover:bg-gray-200 transition-all duration-200 ">
+                                <span>Explore more</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- feature wrap -->
+        <div class="feature-wrap lg:pt-24 pt-12 lg:pb-6 pb-0">
+            <div class="max-w-screen-xl mx-auto px-3 sm:px-6 md:px-14 lg:px-14 xl:px-18 2xl:px-3 pb-0">  
+                <!-- brand -->
+                <div class="flex justify-center lg:pb-16 pb-10">
+                    <h2 class="lg:text-2xl text-xl font-medium text-center text-white/60">Trusted by 500+ teams to empower 2,00,000+ people</h2>
+                </div>
+                <div class="flex justify-center relative lg:pb-24 pb-12">
+                    <div id="autoscroll-carousel" class="splide slider-no-arrows slider-no-dots slider-pagination-top-right position-static mb-3">
+                        <div class="splide__track">
+                            <ul class="splide__list">
+                                <!-- slider -->
+                                <li class="splide__slide"><img loading="lazy" src="dist/images/img/b-1-w.png" alt="brand" class="h-7"></li>
+                                <li class="splide__slide"><img loading="lazy" src="dist/images/img/b-2-w.png" alt="brand" class="h-7"></li>
+                                <li class="splide__slide"><img loading="lazy" src="dist/images/img/b-3-w.png" alt="brand" class="h-7"></li>
+                                <li class="splide__slide"><img loading="lazy" src="dist/images/img/b-4-w.png" alt="brand" class="h-7"></li>
+                                <li class="splide__slide"><img loading="lazy" src="dist/images/img/b-5-w.png" alt="brand" class="h-7"></li>
+                                <li class="splide__slide"><img loading="lazy" src="dist/images/img/b-6-w.png" alt="brand" class="h-7"></li>
+                            </ul>
+                        </div>
+                    </div>  
+                </div>
+                <!-- title -->
+                <div class="flex flex-col items-center text-center font-dm xl:w-7/12 lg:w-2/3 mx-auto justify-between lg:pb-16 pb-10">
+                    <h2 class="lg:text-5xl md:text-4xl text-3xl font-medium tracking-tighter text-white mb-4 " data-aos="fade-up" data-aos-duration="200">
+                        Discover what customers expect and go beyond to amaze them
+                    </h2>
+                    <p class="text-white/80 text-lg font-normal xl:px-12 px-0 " data-aos="fade-up" data-aos-duration="300">
+                        More balanced you — and works tirelessly to help you get there.
+                    </p>
+                </div>
+                <!-- grid -->
+                <div class="grid lg:grid-cols-12 grid-cols-1 gap-6 relative">
+                    <div class="w-full col-span-5 mb-6" data-aos="zoom-in" data-aos-duration="400" data-aos-delay="0">
+                        <div class="overflow-hidden rounded-xl" data-aos="zoom-in" data-aos-duration="400" data-aos-delay="0">
+                            <a href="dist/images/about-video.mp4" class="glightbox relative" data-type="video">
+                                <img src="dist/images/img/video-8.webp" alt="banner" class="object-cover w-full" loading="lazy">
+                                <div class="w-16 h-16 absolute z-10 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 rounded-full flex items-center justify-center text-center" style="background-color: rgba(255, 255, 255, 0.4);">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="currentColor" class="bi bi-play-fill text-white" viewBox="0 0 16 16">
+                                    <path d="m11.596 8.697-6.363 3.692c-.54.313-1.233-.066-1.233-.697V4.308c0-.63.692-1.01 1.233-.696l6.363 3.692a.802.802 0 0 1 0 1.393"/>
+                                    </svg>
+                                </div>
+                            </a>
+                        </div>   
+                    </div>
+                    <div class="w-full col-span-7 mb-6" data-aos="zoom-in" data-aos-duration="400" data-aos-delay="0">
+                        <div class="grid md:grid-cols-2 grid-cols-1 gap-6 relative">
+                            <div class="w-full">
+                                <div class="feature-div border border-gray-800 bg-gray-900 rounded-xl xl:p-11 p-6 pr-4" data-aos="zoom-in" data-aos-duration="400" data-aos-delay="0">
+                                    <div class="flex flex-col">
+                                        <svg viewBox="0 0 24 24" width="40" height="40" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" class="text-gray-100"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                                        <h3 class="text-gray-100 font-medium mt-6 xl:text-3xl text-2xl">Content<br>Management</h3>
+                                        <p class="text-gray-400 mb-0 mt-1 text-base">Our design services starts and ends with a best-in-class experience.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="w-full">
+                                <div class="feature-div border border-gray-800 bg-gray-900 rounded-xl xl:p-11 p-6 pr-4" data-aos="zoom-in" data-aos-duration="400" data-aos-delay="0">
+                                    <div class="flex flex-col">
+                                        <svg viewBox="0 0 24 24" width="40" height="40" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" class="text-gray-100"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+                                        <h3 class="text-gray-100 font-medium mt-6 xl:text-3xl text-2xl">Digital Transformation</h3>
+                                        <p class="text-gray-400 mb-0 mt-1 text-base">Our design services starts and ends with a best-in-class experience.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="w-full">
+                                <div class="feature-div border border-gray-800 bg-gray-900 rounded-xl xl:p-11 p-6 pr-4" data-aos="zoom-in" data-aos-duration="400" data-aos-delay="0">
+                                    <div class="flex flex-col">
+                                        <svg viewBox="0 0 24 24" width="40" height="40" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" class="text-gray-100"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg>
+                                        <h3 class="text-gray-100 font-medium mt-6 xl:text-3xl text-2xl">Market <br> Performance</h3>
+                                        <p class="text-gray-400 mb-0 mt-1 text-base">Our design services starts and ends with a best-in-class experience.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="w-full">
+                                <div class="feature-div border border-gray-800 bg-gray-900 rounded-xl xl:p-11 p-6 pr-4" data-aos="zoom-in" data-aos-duration="400" data-aos-delay="0">
+                                    <div class="flex flex-col">
+                                        <svg viewBox="0 0 24 24" width="40" height="40" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" class="text-gray-100"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
+                                        <h3 class="text-gray-100 font-medium mt-6 xl:text-3xl text-2xl">Data <br> Analytics </h3>
+                                        <p class="text-gray-400 mb-0 mt-1 text-base">Our design services starts and ends with a best-in-class experience.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div data-aos="zoom-in" data-aos-duration="400" data-delay="400" class="flex lg:flex-row flex-col lg:items-center lg:px-10 px-6 py-5 border border-gray-800 bg-gray-900 rounded-xl mt-6">
+                            <div class="lg:mb-0 mb-3">
+                                <span class="font-medium text-white text-[22px] leading-normal mb-2 inline-block">You have got a unique business</span>
+                                <p class="fw-400 text-gray-400 m-0 text-[15px] lg:w-[75%]">Your specific needs, processes, and customers to craft systems that actually work</p>
+                            </div>
+                            <div class="">
+                                <a href="pricing-2.html" class="inline-flex items-center justify-center gap-2 px-6 py-3 text-gray-900 text-base font-medium bg-cyan-500 hover:bg-cyan-600 rounded-lg transition duration-300 aos-animate" data-aos="zoom-in" data-aos-duration="400">
+                                    <span>Contact</span>
+                                    <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="text-gray-900">
+                                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                                    <polyline points="7 7 17 7 17 17"></polyline>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+        <!-- service wrap-->
+        <div class="service-wrap lg:pt-24 pt-12 lg:pb-6 pb-0">
+            <div class="max-w-screen-xl mx-auto px-3 sm:px-6 md:px-14 lg:px-14 xl:px-18 2xl:px-3 pb-0">  
+                <!-- title -->
+                <div class="flex flex-col items-start text-left font-dm xl:w-7/12 lg:w-2/3 justify-between lg:pb-16 pb-10">
+                    <h2 class="lg:text-5xl md:text-4xl text-3xl font-medium tracking-tighter text-left text-white mb-4 " data-aos="fade-up" data-aos-duration="200">
+                        Discover what customers expect and go beyond to amaze them
+                    </h2>
+                    <p class="text-white/80 text-lg font-normal text-start lg:w-[75%]" data-aos="fade-up" data-aos-duration="300">
+                        Our ever-growing database of 30M+ companies and 190M+ people ensures you are never missing an opportunity.
+                    </p>
+                </div>
+                <div class="grid lg:grid-cols-3 md:grid-cols-2 grid-cols-1 gap-6 relative">
+                    <div class="w-full">
+                        <div class="feature-div border border-gray-800 bg-gray-900 rounded-xl lg:p-6 p-4 pr-4" data-aos="zoom-in" data-aos-duration="400" data-aos-delay="0">
+                            <div class="flex flex-col">
+                                <i class="w-16 h-16 rounded-xl bg-[linear-gradient(to_bottom,#b8fb04,#91ffae)] flex align-center items-center justify-center text-center">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="35" height="35" fill="currentColor" class="bi bi-boxes text-gray-900" viewBox="0 0 16 16"><path d="M7.752.066a.5.5 0 0 1 .496 0l3.75 2.143a.5.5 0 0 1 .252.434v3.995l3.498 2A.5.5 0 0 1 16 9.07v4.286a.5.5 0 0 1-.252.434l-3.75 2.143a.5.5 0 0 1-.496 0l-3.502-2-3.502 2.001a.5.5 0 0 1-.496 0l-3.75-2.143A.5.5 0 0 1 0 13.357V9.071a.5.5 0 0 1 .252-.434L3.75 6.638V2.643a.5.5 0 0 1 .252-.434zM4.25 7.504 1.508 9.071l2.742 1.567 2.742-1.567zM7.5 9.933l-2.75 1.571v3.134l2.75-1.571zm1 3.134 2.75 1.571v-3.134L8.5 9.933zm.508-3.996 2.742 1.567 2.742-1.567-2.742-1.567zm2.242-2.433V3.504L8.5 5.076V8.21zM7.5 8.21V5.076L4.75 3.504v3.134zM5.258 2.643 8 4.21l2.742-1.567L8 1.076zM15 9.933l-2.75 1.571v3.134L15 13.067zM3.75 14.638v-3.134L1 9.933v3.134z"></path></svg>
+                                </i>                                
+                                <h3 class="text-gray-100 lg:text-5xl text-3xl font-semibold mt-6"><span data-percentage="9.8" class="exsit-counter">6.7</span><span class="font-normal">x</span></h3>
+                                <h4 class="text-gray-200 text-2xl font-medium mb-4 mt-4">In-house & <br> independent</h4>
+                                <a href="#" class="text-gray-400 font-medium text-base items-center flex gap-2 mb-0">Read more <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-arrow-up-right ms-2"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="w-full">
+                        <div class="feature-div border border-gray-800 bg-gray-900 rounded-xl lg:p-6 p-4 pr-4" data-aos="zoom-in" data-aos-duration="400" data-aos-delay="0">
+                            <div class="flex flex-col">
+                                <i class="w-16 h-16 rounded-xl bg-[linear-gradient(to_bottom,#ffed63,#ffcc91)] flex align-center items-center justify-center text-center">
+                                    <svg viewBox="0 0 24 24" width="38" height="38" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" class="text-gray-900"><line x1="16.5" y1="9.4" x2="7.5" y2="4.21"></line><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+                                </i>                                
+                                <h3 class="text-gray-100 lg:text-5xl text-3xl font-semibold mt-6"><span data-percentage="22.4" class="exsit-counter">22.4</span><span class="font-normal">h</span></h3>
+                                <h4 class="text-gray-200 text-2xl font-medium mb-4 mt-4">Crafting digital <br> experiences</h4>
+                                <a href="#" class="text-gray-400 font-medium text-base items-center flex gap-2 mb-0">Read more <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-arrow-up-right ms-2"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="w-full">
+                        <div class="feature-div border border-gray-800 bg-gray-900 rounded-xl lg:p-6 p-4 pr-4" data-aos="zoom-in" data-aos-duration="400" data-aos-delay="0">
+                            <div class="flex flex-col">
+                                <i class="w-16 h-16 rounded-xl bg-[linear-gradient(to_bottom,#98fcff,#d7e0ff)] flex align-center items-center justify-center text-center">
+                                    <svg viewBox="0 0 24 24" width="38" height="38" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="text-gray-900"><line x1="6" y1="3" x2="6" y2="15"></line><circle cx="18" cy="6" r="3"></circle><circle cx="6" cy="18" r="3"></circle><path d="M18 9a9 9 0 0 1-9 9"></path></svg>
+                                </i>                                
+                                <h3 class="text-gray-100 lg:text-5xl text-3xl font-semibold mt-6"><span data-percentage="8.9" class="exsit-counter">8.9</span><span class="font-normal">*</span></h3>
+                                <h4 class="text-gray-200 text-2xl font-medium mb-4 mt-4">Awards from <br> Digital Media</h4>
+                                <a href="#" class="text-gray-400 font-medium text-base items-center flex gap-2 mb-0">Read more <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-arrow-up-right ms-2"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- feature -->
+        <div class="feature-wrap font-dm lg:pt-24 pt-12 pb-0 lg:pb-5">
+            <div class="max-w-screen-xl mx-auto px-3 sm:px-6 md:px-14 lg:px-14 xl:px-18 2xl:px-3">
+                <div class="grid lg:grid-cols-2 grid-cols-1 xl:gap-20 gap-6">
+                    <div class="w-full">
+                        <h2 class="lg:text-5xl md:text-4xl text-3xl font-medium text-white lg:mb-8 mb-4" data-aos="fade-up" data-aos-duration="200">
+                            We craft premium designs for agencies and global brands
+                        </h2>
+                        <div class="space-y-1" id="accordion2">
+                            <!-- Accordion Item 1 -->
+                            <div class="border-b border-gray-700 pb-1">
+                                <button class="accordion-header w-full flex justify-between items-center px-0 py-4 text-left text-white/90 font-medium focus:outline-none">
+                                    <span class="text-lg">Unleash your datas potential</span>
+                                    <svg class="accordion-icon w-5 h-5 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                    </svg>
+                                </button>
+                                <div class="accordion-content px-0 pt-3 pb-4 text-white/80 text-[17px] font-normal leading-relaxed lg:pr-10 ">
+                                    Our design services starts and ends with a best-in-class experience strategy that builds brands. When you join our journey, you are choosing a partner who believes in a healthier, more balanced you.
+                                </div>
+                            </div>
+
+                            <!-- Accordion Item 2 -->
+                            <div class="border-b border-gray-700 pb-1">
+                                <button class="accordion-header w-full flex justify-between items-center px-0 py-4 text-left text-white/90 font-medium focus:outline-none">
+                                    <span class="text-lg">One payment at a time</span>
+                                    <svg class="accordion-icon w-5 h-5 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                    </svg>
+                                </button>
+                                <div class="accordion-content px-0 pt-3 pb-4 text-white/80 text-[17px] font-normal leading-relaxed lg:pr-10 hidden">
+                                    Our design services starts and ends with a best-in-class experience strategy that builds brands. When you join our journey, you are choosing a partner who believes in a healthier, more balanced you.
+                                </div>
+                            </div>
+                            <!-- Accordion Item 1 -->
+                            <div class="border-b border-gray-700 pb-1">
+                                <button class="accordion-header w-full flex justify-between items-center px-0 py-4 text-left text-white/90 font-medium focus:outline-none">
+                                    <span class="text-lg">Every customer insight place</span>
+                                    <svg class="accordion-icon w-5 h-5 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                    </svg>
+                                </button>
+                                <div class="accordion-content px-0 pt-3 pb-4 text-white/80 text-[17px] font-normal leading-relaxed lg:pr-10 hidden">
+                                    Our design services starts and ends with a best-in-class experience strategy that builds brands. When you join our journey, you are choosing a partner who believes in a healthier, more balanced you.
+                                </div>
+                            </div>
+
+                            <!-- Accordion Item 2 -->
+                            <div class="border-b border-gray-700 pb-1">
+                                <button class="accordion-header w-full flex justify-between items-center px-0 py-4 text-left text-white/90 font-medium focus:outline-none">
+                                    <span class="text-lg">Does exsit have app</span>
+                                    <svg class="accordion-icon w-5 h-5 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                    </svg>
+                                </button>
+                                <div class="accordion-content px-0 pt-3 pb-4 text-white/80 text-[17px] font-normal leading-relaxed lg:pr-10 hidden">
+                                    Our design services starts and ends with a best-in-class experience strategy that builds brands. When you join our journey, you are choosing a partner who believes in a healthier, more balanced you.
+                                </div>
+                            </div>
+
+                            <div class="border-b border-gray-700 pb-1">
+                                <button class="accordion-header w-full flex justify-between items-center px-0 py-4 text-left text-white/90 font-medium focus:outline-none">
+                                    <span class="text-lg">One payment at a time</span>
+                                    <svg class="accordion-icon w-5 h-5 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                    </svg>
+                                </button>
+                                <div class="accordion-content px-0 pt-3 pb-4 text-white/80 text-[17px] font-normal leading-relaxed lg:pr-10 hidden">
+                                    Our design services starts and ends with a best-in-class experience strategy that builds brands. When you join our journey, you are choosing a partner who believes in a healthier, more balanced you.
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="overflow-hidden rounded-xl w-full group flex max-h-96">
+                        <img src="dist/images/img/about-8.webp" alt="feature" class="object-cover w-full transition-transform duration-1000 group-hover:scale-105" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- price wrap-->
+        <div class="price-wrap font-dm lg:pt-24 pt-12 pb-0 lg:pb-5">
+            <div class="max-w-screen-xl mx-auto px-3 sm:px-6 md:px-14 lg:px-14 xl:px-18 2xl:px-3">
+                <!-- title -->
+                <div class="flex flex-col items-center text-center font-dm xl:w-6/12 lg:w-2/3 mx-auto justify-between lg:pb-16 pb-10">
+                    <h2 class="lg:text-5xl md:text-4xl text-3xl font-medium tracking-tighter text-white mb-4" data-aos="fade-up" data-aos-duration="200">
+                        Built to scale with flexible pricing with your need
+                    </h2>
+                    <p class="text-white/80 text-lg font-medium max-w-xl lg:px-4 px-0" data-aos="fade-up" data-aos-duration="300">
+                        A healthier you — and works tirelessly to help you achieve it.
+                    </p>
+                    <div class="flex items-center gap-3 pt-8 justify-center" data-aos="fade-up" data-aos-duration="400">
+                        <span class="text-white/70 font-medium text-[16px]">Bill monthly</span>
+                        <label for="billing-toggle" class="relative inline-block w-11 h-6 cursor-pointer">
+                            <input type="checkbox" id="billing-toggle" class="sr-only peer" checked>
+                            <div class="block bg-gray-700 w-11 h-6 rounded-full peer-checked:bg-green-500 transition-all duration-300"></div>
+                            <div class="absolute top-0.5 left-0.5 bg-white w-5 h-5 rounded-full shadow-md transform transition-all duration-300 peer-checked:translate-x-5"></div>
+                        </label>
+                        <span class="text-white/70 font-medium text-[16px]">Bill annually</span>
+                    </div>
+                </div>
+                <!-- flex -->
+                <div class="flex justify-center flex-wrap mx-auto xl:w-8/12 lg:w-9/12">
+                    <div class="grid md:grid-cols-2 lg:gap-10 gap-6">
+                        <div class="w-full mb-6" data-aos="zoom-in" data-aos-duration="400" data-aos-delay="0">
+                            <div class="flex flex-col p-1 bg-cyan-900 rounded-xl">
+                                <!-- Top Banner -->
+                                <div class="py-1 text-xs font-semibold uppercase text-cyan-400 text-center flex items-center justify-center gap-1">
+                                    <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                                    </svg>
+                                    Get 20% off annually
+                                </div>
+                                <!-- Main Card -->
+                                <div class="flex flex-col lg:p-10 p-6 gap-6 bg-[#111111] rounded-xl">
+                                <!-- Title + Subtitle -->
+                                <div>
+                                    <h3 class="text-gray-100 font-medium text-3xl">Startup</h3>
+                                    <p class="text-gray-300 font-medium text-base mt-1 lg:pr-5"> Best for startup business owners who needs for business. </p>
+                                </div>
+                                <!-- Price -->
+                                <h4 class="lg:text-5xl text-4xl font-bold text-gray-100 leading-none mb-0">
+                                    <span class="price" data-monthly="29" data-annually="299">$29</span>
+                                    <span class="text-sm font-medium text-gray-500 tracking-wide">/ month</span>
+                                </h4>
+                                <!-- Divider -->
+                                <div class="border-t border-gray-800"></div>
+                                <!-- CTA Button -->
+                                <a href="pricing.html" class="bg-cyan-900 text-cyan-400 border-0 rounded-md px-5 py-3 text-center text-base font-medium inline-flex items-center justify-center hover:brightness-95 transition">
+                                    <span>Start trial for 14 days</span>
+                                    <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="ml-2"> <line x1="7" y1="17" x2="17" y2="7"></line> <polyline points="7 7 17 7 17 17"></polyline> </svg>
+                                </a>
+                                <!-- Divider -->
+                                <div class="border-t border-gray-800"></div>
+                                <!-- Features List -->
+                                <div class="flex flex-col gap-2 text-base text-gray-200 font-medium">
+                                    <p class="flex items-center gap-2">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="text-cyan-400" viewBox="0 0 16 16"> <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z" /> </svg>
+                                    10 GB disk space availability
+                                    </p>
+                                    <p class="flex items-center gap-2">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="text-cyan-400" viewBox="0 0 16 16"> <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z" /> </svg>
+                                    50 GB NVMe SSD for use
+                                    </p>
+                                    <p class="flex items-center gap-2">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="text-cyan-400" viewBox="0 0 16 16"> <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z" /> </svg>
+                                    Free platform access for all
+                                    </p>
+                                    <p class="flex items-center gap-2">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="text-cyan-400" viewBox="0 0 16 16"> <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z" /> </svg>
+                                    Lifetime updates facility
+                                    </p>
+                                    <p class="flex items-center gap-2">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="text-cyan-400" viewBox="0 0 16 16"> <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z" /> </svg>
+                                    One year support
+                                    </p>
+                                </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="w-full " data-aos="zoom-in" data-aos-duration="400" data-aos-delay="0">
+                            <div class="flex flex-col p-1 bg-cyan-900 rounded-xl">
+                                <!-- Top Banner -->
+                                <div class="py-1 text-xs font-semibold uppercase text-cyan-400 text-center flex items-center justify-center gap-1">
+                                    <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                                    </svg>
+                                    Get 32% off annually
+                                </div>
+                                <!-- Main Card -->
+                                <div class="flex flex-col lg:p-10 p-6 gap-6 bg-[#111111] rounded-xl">
+                                <!-- Title + Subtitle -->
+                                <div>
+                                    <h3 class="text-gray-100 font-medium text-3xl">Enterprise</h3>
+                                    <p class="text-gray-300 font-medium text-base mt-1 lg:pr-5"> Best for enterprise business owners who needs for business. </p>
+                                </div>
+                                <!-- Price -->
+                                <h4 class="lg:text-5xl text-4xl font-bold text-gray-100 leading-none mb-0">
+                                    <span class="price" data-monthly="29" data-annually="299">$99</span>
+                                    <span class="text-sm font-medium text-gray-500 tracking-wide">/ month</span>
+                                </h4>
+                                <!-- Divider -->
+                                <div class="border-t border-gray-800"></div>
+                                <!-- CTA Button -->
+                                <a href="pricing.html" class="bg-cyan-900 text-cyan-400 border-0 rounded-md px-5 py-3 text-center text-base font-medium inline-flex items-center justify-center hover:brightness-95 transition">
+                                    <span>Start trial for 14 days</span>
+                                    <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="ml-2"> <line x1="7" y1="17" x2="17" y2="7"></line> <polyline points="7 7 17 7 17 17"></polyline> </svg>
+                                </a>
+                                <!-- Divider -->
+                                <div class="border-t border-gray-800"></div>
+                                <!-- Features List -->
+                                <div class="flex flex-col gap-2 text-base text-gray-200 font-medium">
+                                    <p class="flex items-center gap-2">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="text-cyan-400" viewBox="0 0 16 16"> <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z" /> </svg>
+                                    100 GB disk space availability
+                                    </p>
+                                    <p class="flex items-center gap-2">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="text-cyan-400" viewBox="0 0 16 16"> <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z" /> </svg>
+                                    500 GB NVMe SSD for use
+                                    </p>
+                                    <p class="flex items-center gap-2">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="text-cyan-400" viewBox="0 0 16 16"> <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z" /> </svg>
+                                    Free platform access for all
+                                    </p>
+                                    <p class="flex items-center gap-2">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="text-cyan-400" viewBox="0 0 16 16"> <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z" /> </svg>
+                                    Lifetime updates facility
+                                    </p>
+                                    <p class="flex items-center gap-2">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="text-cyan-400" viewBox="0 0 16 16"> <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z" /> </svg>
+                                    One year support
+                                    </p>
+                                </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- feedback wrap-->
+        <div class="faq-wrap font-dm lg:pt-24 pt-12 pb-0 lg:pb-5">
+            <div class="max-w-screen-xl mx-auto px-3 sm:px-6 md:px-14 lg:px-14 xl:px-18 2xl:px-3">
+                <div class="grid lg:grid-cols-12 lg:gap-24 relative lg:space-y-0 space-y-6">
+                    <div class="lg:col-span-5 text-start flex flex-col pe-lg-5">
+                        <h2 class="text-4xl lg:text-5xl text-white font-medium mb-3 lg:mb-4 mt-4 " data-aos="fade-up" data-aos-delay="200" data-aos-duration="400">Have any questions? here some answers</h2>
+                        <p class="text-white/80 font-normal pe-lg-5 me-lg-4 " data-aos="fade-up" data-aos-delay="200" data-aos-duration="400">Whether you're building a startup landing page, a dashboard interface, or a modern web app gives you full control.</p>
+                        <div class="mt-auto pt-4" data-aos="fade-up" data-aos-delay="200" data-aos-duration="400">
+                            <a href="pricing-2.html" class="inline-flex items-center justify-center gap-2 px-6 py-3 text-gray-900 text-base font-medium bg-cyan-500 hover:bg-cyan-600 rounded-lg transition duration-300" data-aos="zoom-in" data-aos-duration="400">
+                                <span>Check out more</span>
+                                <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="text-gray-900">
+                                <line x1="7" y1="17" x2="17" y2="7"></line>
+                                <polyline points="7 7 17 7 17 17"></polyline>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-6 text-start flex flex-col lg:pl-16">                        
+                        <div class="space-y-4" id="accordion">
+                            <!-- Accordion Item 1 -->
+                            <div class="border border-gray-800 bg-gray-900 rounded-lg shadow-md">
+                                <button class="accordion-header w-full flex justify-between items-center px-5 py-4 text-left text-white/90 font-medium focus:outline-none">
+                                <span class="text-lg">Q1. What is the design process for branding?</span>
+                                <svg class="accordion-icon w-5 h-5 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                                </button>
+                                <div class="accordion-content px-5 pt-3 pb-4 text-white/70 text-base font-medium leading-7 ">
+                                    Our design services starts and ends with a best-in-class experience strategy that builds brands. When you join our journey, you are choosing a partner who believes in a healthier, more balanced you.
+                                </div>
+                            </div>
+                            <!-- Accordion Item 2 -->
+                            <div class="border border-gray-800 bg-gray-900 rounded-lg shadow-md">
+                                <button class="accordion-header w-full flex justify-between items-center px-5 py-4 text-left text-white/90 font-medium focus:outline-none">
+                                <span class="text-lg">Q2. How much does logo design service cost?</span>
+                                <svg class="accordion-icon w-5 h-5 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                                </button>
+                                <div class="accordion-content px-5 pt-3 pb-4 text-white/70 text-base font-medium leading-7 hidden">
+                                    Our design services starts and ends with a best-in-class experience strategy that builds brands. When you join our journey, you are choosing a partner who believes in a healthier, more balanced you.
+                                </div>
+                            </div>
+                            <!-- Accordion Item 1 -->
+                            <div class="border border-gray-800 bg-gray-900 rounded-lg shadow-md">
+                                <button class="accordion-header w-full flex justify-between items-center px-5 py-4 text-left text-white/90 font-medium focus:outline-none">
+                                <span class="text-lg">Q3. How Long Will It Take To Complete My Project?</span>
+                                <svg class="accordion-icon w-5 h-5 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                                </button>
+                                <div class="accordion-content px-5 pt-3 pb-4 text-white/70 text-base font-medium leading-7 hidden">
+                                    Our design services starts and ends with a best-in-class experience strategy that builds brands. When you join our journey, you are choosing a partner who believes in a healthier, more balanced you.
+                                </div>
+                            </div>
+                            <!-- Accordion Item 2 -->
+                            <div class="border border-gray-800 bg-gray-900 rounded-lg shadow-md">
+                                <button class="accordion-header w-full flex justify-between items-center px-5 py-4 text-left text-white/90 font-medium focus:outline-none">
+                                <span class="text-lg">Q4. What Is Included In A Round Of Revisions?</span>
+                                <svg class="accordion-icon w-5 h-5 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                                </button>
+                                <div class="accordion-content px-5 pt-3 pb-4 text-white/70 text-base font-medium leading-7 hidden">
+                                    Our design services starts and ends with a best-in-class experience strategy that builds brands. When you join our journey, you are choosing a partner who believes in a healthier, more balanced you.
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- feature wrap -->
+        <div class="feedback-wrap lg:py-24 py-12">
+            <div class="max-w-screen-xl mx-auto px-3 sm:px-6 md:px-14 lg:px-14 xl:px-18 2xl:px-3 pb-0">
+                <!-- title -->
+                <div class="flex flex-col items-center text-center font-dm xl:w-7/12 lg:w-2/3 mx-auto justify-between lg:pb-16 pb-10">
+                    <h2 class="lg:text-5xl md:text-4xl text-3xl font-medium tracking-tighter text-white mb-4 " data-aos="fade-up" data-aos-duration="200">
+                        Understand expectations, then delight customers completely
+                    </h2>
+                    <p class="text-white/80 text-lg font-normal xl:px-12 px-0 " data-aos="fade-up" data-aos-duration="300">
+                        More balanced you — and works tirelessly to help you get there.
+                    </p>
+                </div>
+                <!-- grid -->
+                <div class="grid lg:grid-cols-3 grid-cols-1 gap-6">
+                    <div class="w-full space-y-6">
+                        <!-- feedback -->
+                        <div class="feedback font-dm bg-gray-900 border border-gray-800 rounded-xl lg:p-6 p-5 " data-aos="fade-up" data-aos-duration="400">
+                            <div class="flex flex-col">
+                                <!-- Stars + Rating -->
+                                <div class="flex flex-row gap-1 mb-3">
+                                    <!-- 4 filled stars -->
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-star-fill text-orange-500" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"></path>
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-star-fill text-orange-500" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"></path>
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-star-fill text-orange-500" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"></path>
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-star-fill text-orange-500" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"></path>
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-star-fill text-gray-500" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"></path>
+                                    </svg>
+                                    <span class="text-gray-900 text-base font-medium inline-block leading-[1.375rem] ps-1 pb-1">4.4</span>
+                                </div>
+                                <!-- Feedback Text -->
+                                <p class="text-white/90 text-[22px] leading-8 font-normal pe-2 lg:mb-14 mb-6 italic">
+                                Fast, reliable, &amp; friendly service every time. I trust them and always recommend them friends and family.
+                                </p>
+                                <!-- User Info -->
+                                <div class="flex flex-row gap-3 mt-2 items-center">
+                                    <img src="dist/images/avatars/avater-13.webp" alt="avater" class="w-12 h-12 rounded-full" loading="lazy">
+                                    <div class="flex flex-col">
+                                    <span class="text-base text-white/90 font-medium leading-[1.375rem]">Goria Coast</span>
+                                    <span class="text-sm text-white/70 font-light leading-[1.375rem]">Founder and CEO of Exsit</span>
+                                    </div>
+                                    <div class="ms-auto">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" fill="currentColor" class="bi bi-quote text-gray-400" viewBox="0 0 16 16">
+                                            <path d="M12 12a1 1 0 0 0 1-1V8.558a1 1 0 0 0-1-1h-1.388q0-.527.062-1.054.093-.558.31-.992t.559-.683q.34-.279.868-.279V3q-.868 0-1.52.372a3.3 3.3 0 0 0-1.085.992 4.9 4.9 0 0 0-.62 1.458A7.7 7.7 0 0 0 9 7.558V11a1 1 0 0 0 1 1zm-6 0a1 1 0 0 0 1-1V8.558a1 1 0 0 0-1-1H4.612q0-.527.062-1.054.094-.558.31-.992.217-.434.559-.683.34-.279.868-.279V3q-.868 0-1.52.372a3.3 3.3 0 0 0-1.085.992 4.9 4.9 0 0 0-.62 1.458A7.7 7.7 0 0 0 3 7.558V11a1 1 0 0 0 1 1z"></path>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- feedback -->
+                        <div class="feedback font-dm bg-gray-900 border border-gray-800 rounded-xl lg:p-6 p-5 " data-aos="fade-up" data-aos-duration="400">
+                            <div class="flex flex-col">
+                                <!-- Stars + Rating -->
+                                <div class="flex flex-row gap-1 mb-3">
+                                    <!-- 4 filled stars -->
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-star-fill text-orange-500" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"></path>
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-star-fill text-orange-500" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"></path>
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-star-fill text-orange-500" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"></path>
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-star-fill text-orange-500" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"></path>
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-star-fill text-gray-500" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"></path>
+                                    </svg>
+                                    <span class="text-gray-900 text-base font-medium inline-block leading-[1.375rem] ps-1 pb-1">4.4</span>
+                                </div>
+                                <!-- Feedback Text -->
+                                <p class="text-white/90 text-[22px] leading-8 font-normal pe-2 mb-8 italic">
+                                    High-quality service, consistent communication, and a real commit to customer success every step of the way
+                                </p>
+                                <!-- User Info -->
+                                <div class="flex flex-row gap-3 mt-2 items-center">
+                                    <img src="dist/images/avatars/avater-12.webp" alt="avater" class="w-12 h-12 rounded-full" loading="lazy">
+                                    <div class="flex flex-col">
+                                    <span class="text-base text-white/90 font-medium leading-[1.375rem]">Jane Smith</span>
+                                    <span class="text-sm text-white/70 font-light leading-[1.375rem]">Founder and CEO of Exsit</span>
+                                    </div>
+                                    <div class="ms-auto">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" fill="currentColor" class="bi bi-quote text-gray-400" viewBox="0 0 16 16">
+                                            <path d="M12 12a1 1 0 0 0 1-1V8.558a1 1 0 0 0-1-1h-1.388q0-.527.062-1.054.093-.558.31-.992t.559-.683q.34-.279.868-.279V3q-.868 0-1.52.372a3.3 3.3 0 0 0-1.085.992 4.9 4.9 0 0 0-.62 1.458A7.7 7.7 0 0 0 9 7.558V11a1 1 0 0 0 1 1zm-6 0a1 1 0 0 0 1-1V8.558a1 1 0 0 0-1-1H4.612q0-.527.062-1.054.094-.558.31-.992.217-.434.559-.683.34-.279.868-.279V3q-.868 0-1.52.372a3.3 3.3 0 0 0-1.085.992 4.9 4.9 0 0 0-.62 1.458A7.7 7.7 0 0 0 3 7.558V11a1 1 0 0 0 1 1z"></path>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="w-full space-y-6">
+                        <!-- feedback -->
+                        <div class="feedback font-dm bg-gray-900 border border-gray-800 rounded-xl lg:p-6 p-5 " data-aos="fade-up" data-aos-duration="400">
+                            <div class="flex flex-col">
+                                <!-- Stars + Rating -->
+                                <div class="flex flex-row gap-1 mb-3">
+                                    <!-- 4 filled stars -->
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-star-fill text-orange-500" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"></path>
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-star-fill text-orange-500" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"></path>
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-star-fill text-orange-500" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"></path>
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-star-fill text-orange-500" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"></path>
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-star-fill text-gray-500" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"></path>
+                                    </svg>
+                                    <span class="text-gray-900 text-base font-medium inline-block leading-[1.375rem] ps-1 pb-1">4.4</span>
+                                </div>
+                                <!-- Feedback Text -->
+                                <p class="text-white/90 text-[22px] leading-8 font-normal pe-2 lg:mb-14 mb-6 italic">
+                                Moving forward, try to delegate more tasks when appropriate to help balance your workload and empower your team members.
+                                </p>
+                                <!-- User Info -->
+                                <div class="flex flex-row gap-3 mt-2 items-center">
+                                    <img src="dist/images/avatars/avater-11.webp" alt="avater" class="w-12 h-12 rounded-full" loading="lazy">
+                                    <div class="flex flex-col">
+                                    <span class="text-base text-white/90 font-medium leading-[1.375rem]">Mystic Maven</span>
+                                    <span class="text-sm text-white/70 font-light leading-[1.375rem]">Founder and CEO of Exsit</span>
+                                    </div>
+                                    <div class="ms-auto">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" fill="currentColor" class="bi bi-quote text-gray-400" viewBox="0 0 16 16">
+                                            <path d="M12 12a1 1 0 0 0 1-1V8.558a1 1 0 0 0-1-1h-1.388q0-.527.062-1.054.093-.558.31-.992t.559-.683q.34-.279.868-.279V3q-.868 0-1.52.372a3.3 3.3 0 0 0-1.085.992 4.9 4.9 0 0 0-.62 1.458A7.7 7.7 0 0 0 9 7.558V11a1 1 0 0 0 1 1zm-6 0a1 1 0 0 0 1-1V8.558a1 1 0 0 0-1-1H4.612q0-.527.062-1.054.094-.558.31-.992.217-.434.559-.683.34-.279.868-.279V3q-.868 0-1.52.372a3.3 3.3 0 0 0-1.085.992 4.9 4.9 0 0 0-.62 1.458A7.7 7.7 0 0 0 3 7.558V11a1 1 0 0 0 1 1z"></path>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- feedback -->
+                        <div class="feedback font-dm bg-gray-900 border border-gray-800 rounded-xl lg:p-6 p-5 " data-aos="fade-up" data-aos-duration="400">
+                            <div class="flex flex-col">
+                                <!-- Stars + Rating -->
+                                <div class="flex flex-row gap-1 mb-3">
+                                    <!-- 4 filled stars -->
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-star-fill text-orange-500" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"></path>
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-star-fill text-orange-500" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"></path>
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-star-fill text-orange-500" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"></path>
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-star-fill text-orange-500" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"></path>
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-star-fill text-gray-500" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"></path>
+                                    </svg>
+                                    <span class="text-gray-900 text-base font-medium inline-block leading-[1.375rem] ps-1 pb-1">4.4</span>
+                                </div>
+                                <!-- Feedback Text -->
+                                <p class="text-white/90 text-[22px] leading-8 font-normal pe-2 mb-8 italic">
+                                    They delivered high-quality service, maintained consistent communication, and showed a real commit to our success every step.
+                                </p>
+                                <!-- User Info -->
+                                <div class="flex flex-row gap-3 mt-2 items-center">
+                                    <img src="dist/images/avatars/avater-14.webp" alt="avater" class="w-12 h-12 rounded-full" loading="lazy">
+                                    <div class="flex flex-col">
+                                    <span class="text-base text-white/90 font-medium leading-[1.375rem]">Medica Deo</span>
+                                    <span class="text-sm text-white/70 font-light leading-[1.375rem]">Founder and CEO of Exsit</span>
+                                    </div>
+                                    <div class="ms-auto">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" fill="currentColor" class="bi bi-quote text-gray-400" viewBox="0 0 16 16">
+                                            <path d="M12 12a1 1 0 0 0 1-1V8.558a1 1 0 0 0-1-1h-1.388q0-.527.062-1.054.093-.558.31-.992t.559-.683q.34-.279.868-.279V3q-.868 0-1.52.372a3.3 3.3 0 0 0-1.085.992 4.9 4.9 0 0 0-.62 1.458A7.7 7.7 0 0 0 9 7.558V11a1 1 0 0 0 1 1zm-6 0a1 1 0 0 0 1-1V8.558a1 1 0 0 0-1-1H4.612q0-.527.062-1.054.094-.558.31-.992.217-.434.559-.683.34-.279.868-.279V3q-.868 0-1.52.372a3.3 3.3 0 0 0-1.085.992 4.9 4.9 0 0 0-.62 1.458A7.7 7.7 0 0 0 3 7.558V11a1 1 0 0 0 1 1z"></path>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="w-full space-y-6">
+                        <!-- feedback -->
+                        <div class="feedback font-dm bg-gray-900 border border-gray-800 rounded-xl lg:p-6 p-5 " data-aos="fade-up" data-aos-duration="400">
+                            <div class="flex flex-col">
+                                <!-- Stars + Rating -->
+                                <div class="flex flex-row gap-1 mb-3">
+                                    <!-- 4 filled stars -->
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-star-fill text-orange-500" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"></path>
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-star-fill text-orange-500" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"></path>
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-star-fill text-orange-500" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"></path>
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-star-fill text-orange-500" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"></path>
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-star-fill text-gray-500" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"></path>
+                                    </svg>
+                                    <span class="text-gray-900 text-base font-medium inline-block leading-[1.375rem] ps-1 pb-1">4.4</span>
+                                </div>
+                                <!-- Feedback Text -->
+                                <p class="text-white/90 text-[22px] leading-8 font-normal pe-2 lg:mb-12 mb-6 italic">
+                                "I've been using the new app update, and I love the simplified interface! It's so much easier to navigate.
+                                </p>
+                                <!-- User Info -->
+                                <div class="flex flex-row gap-3 mt-2 items-center">
+                                    <img src="dist/images/avatars/avater-15.webp" alt="avater" class="w-12 h-12 rounded-full" loading="lazy">
+                                    <div class="flex flex-col">
+                                    <span class="text-base text-white/90 font-medium leading-[1.375rem]">Novata Coast</span>
+                                    <span class="text-sm text-white/70 font-light leading-[1.375rem]">Founder and CEO of Exsit</span>
+                                    </div>
+                                    <div class="ms-auto">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" fill="currentColor" class="bi bi-quote text-gray-400" viewBox="0 0 16 16">
+                                            <path d="M12 12a1 1 0 0 0 1-1V8.558a1 1 0 0 0-1-1h-1.388q0-.527.062-1.054.093-.558.31-.992t.559-.683q.34-.279.868-.279V3q-.868 0-1.52.372a3.3 3.3 0 0 0-1.085.992 4.9 4.9 0 0 0-.62 1.458A7.7 7.7 0 0 0 9 7.558V11a1 1 0 0 0 1 1zm-6 0a1 1 0 0 0 1-1V8.558a1 1 0 0 0-1-1H4.612q0-.527.062-1.054.094-.558.31-.992.217-.434.559-.683.34-.279.868-.279V3q-.868 0-1.52.372a3.3 3.3 0 0 0-1.085.992 4.9 4.9 0 0 0-.62 1.458A7.7 7.7 0 0 0 3 7.558V11a1 1 0 0 0 1 1z"></path>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- feedback -->
+                        <div class="feedback font-dm bg-gray-900 border border-gray-800 rounded-xl lg:p-6 p-5 " data-aos="fade-up" data-aos-duration="400">
+                            <div class="flex flex-col">
+                                <!-- Stars + Rating -->
+                                <div class="flex flex-row gap-1 mb-3">
+                                    <!-- 4 filled stars -->
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-star-fill text-orange-500" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"></path>
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-star-fill text-orange-500" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"></path>
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-star-fill text-orange-500" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"></path>
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-star-fill text-orange-500" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"></path>
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-star-fill text-gray-500" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"></path>
+                                    </svg>
+                                    <span class="text-gray-900 text-base font-medium inline-block leading-[1.375rem] ps-1 pb-1">4.4</span>
+                                </div>
+                                <!-- Feedback Text -->
+                                <p class="text-white/90 text-[22px] leading-8 font-normal pe-2 mb-8 italic">
+                                    One suggestion: it would be incredibly helpful if there was an offline mode for viewing saved articles, as my connectivity can be unreliable.
+                                </p>
+                                <!-- User Info -->
+                                <div class="flex flex-row gap-3 mt-2 items-center">
+                                    <img src="dist/images/avatars/avater-10.webp" alt="avater" class="w-12 h-12 rounded-full" loading="lazy">
+                                    <div class="flex flex-col">
+                                    <span class="text-base text-white/90 font-medium leading-[1.375rem]">Medica Deo</span>
+                                    <span class="text-sm text-white/70 font-light leading-[1.375rem]">Founder and CEO of Exsit</span>
+                                    </div>
+                                    <div class="ms-auto">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" fill="currentColor" class="bi bi-quote text-gray-400" viewBox="0 0 16 16">
+                                            <path d="M12 12a1 1 0 0 0 1-1V8.558a1 1 0 0 0-1-1h-1.388q0-.527.062-1.054.093-.558.31-.992t.559-.683q.34-.279.868-.279V3q-.868 0-1.52.372a3.3 3.3 0 0 0-1.085.992 4.9 4.9 0 0 0-.62 1.458A7.7 7.7 0 0 0 9 7.558V11a1 1 0 0 0 1 1zm-6 0a1 1 0 0 0 1-1V8.558a1 1 0 0 0-1-1H4.612q0-.527.062-1.054.094-.558.31-.992.217-.434.559-.683.34-.279.868-.279V3q-.868 0-1.52.372a3.3 3.3 0 0 0-1.085.992 4.9 4.9 0 0 0-.62 1.458A7.7 7.7 0 0 0 3 7.558V11a1 1 0 0 0 1 1z"></path>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- footer wrap  -->
+        <footer class=" text-gray-100 font-dm footer-wrap">
+            <div class="max-w-screen-xl mx-auto px-3 sm:px-6 md:px-14 lg:px-14 xl:px-18 2xl:px-3 pb-0">
+                <!-- Top Section -->
+                <div class="flex flex-wrap gap-y-4 footer-wrap-top lg:py-14 py-6">
+                    <!-- Logo -->
+                    <div class="flex items-center w-full 2xl:w-3/6 xl:w-1/3 lg:w-1/3">
+                        <a href="index.html" class="inline-block relative">
+                            <img src="dist/images/logo/logo-cyan-white.png" alt="logo" class="h-10 w-auto" loading="lazy" />
+                        </a>
+                    </div>
+
+                    <!-- Contact Info -->
+                    <div class="w-full 2xl:w-3/6 xl:w-2/3 lg:w-2/3">
+                        <div class="flex flex-wrap gap-y-3">
+                            <!-- Phone -->
+                                <div class="flex flex-row gap-3 items-center w-full md:w-1/2">
+                                    <div class="bg-gray-800 p-3 rounded-full">
+                                        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" class="text-white"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                                    </div>
+                                    <div>
+                                        <p class="text-2xl font-semibold mb-0">+98 (7765) 3422</p>
+                                        <p class="text-base font-medium text-gray-400">Speak with our team</p>
+                                    </div>
+                                </div>
+
+                                <!-- Email -->
+                                <div class="flex flex-row gap-3 items-center w-full md:w-1/2">
+                                    <div class="bg-gray-800 p-3 rounded-full">
+                                        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" class="text-white"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                                    </div>
+                                    <div>
+                                        <p class="text-2xl font-semibold mb-0">chat@uitheme.shop</p>
+                                        <p class="text-base font-medium text-gray-400">Chat with our team</p>
+                                    </div>
+                                </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Separator -->
+                <div class="border-t border-gray-800 my-0"></div>
+
+                <!-- Newsletter + Links -->
+                <div class="grid lg:grid-cols-2 lg:gap-24 gap-y-16 footer-wrap-content">
+                    <!-- Newsletter -->
+                    <div class="lg:border-r border-gray-800 max-w-md">
+                        <h3 class="lg:text-[32px] md:text-3xl text-2xl font-medium mb-2">Our newsletter delivers fresh updates to your inbox</h3>
+                        <p class="text-gray-400 mb-5">A weekly digest of latest news, articles and resources</p>
+                        <div class="flex flex-col sm:flex-row gap-3 mt-2 mb-4">
+                            <input type="email" placeholder="Enter email address." class="flex-1 px-4 py-3 rounded-md text-gray-900 text-sm w-full" />
+                            <button class="bg-cyan-500 hover:bg-cyan-400 text-gray-900 px-6 py-3 rounded-md transition">Subscribe</button>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <p class="text-gray-400 text-sm">Follow us:</p>
+                            <ul class="flex gap-3 ml-2">
+                                <li>
+                                    <a href="#" aria-label="facebook">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-facebook text-gray-300" viewBox="0 0 16 16">
+                                            <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"/>
+                                        </svg>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" aria-label="linkedin">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-linkedin text-gray-300" viewBox="0 0 16 16">
+                                        <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/>
+                                        </svg>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" aria-label="twitch">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-twitch text-gray-300" viewBox="0 0 16 16">
+                                            <path d="M3.857 0 1 2.857v10.286h3.429V16l2.857-2.857H9.57L14.714 8V0zm9.714 7.429-2.285 2.285H9l-2 2v-2H4.429V1.143h9.142z"/>
+                                            <path d="M11.857 3.143h-1.143V6.57h1.143zm-3.143 0H7.571V6.57h1.143z"/>
+                                        </svg>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" aria-label="twitter">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-twitter-x text-gray-300" viewBox="0 0 16 16">
+                                            <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z"/>
+                                        </svg>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Footer Links -->
+                    <div class="grid grid-cols-3 sm:grid-cols-3 gap-6">
+                        <div>
+                            <h4 class="text-lg font-medium text-gray-400 mb-5">Pages</h4>
+                            <ul class="footer-link flex flex-col gap-3 text-sm text-gray-400">
+                                <li><a href="#">Who We Are</a></li>
+                                <li><a href="#">Our Service</a></li>
+                                <li><a href="#">Affordable Pricing</a></li>
+                                <li><a href="#">Our Members</a></li>
+                                <li><a href="#">Explore Career</a></li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-medium text-gray-400 mb-5">Company</h4>
+                            <ul class="footer-link flex flex-col gap-3 text-sm text-gray-400">
+                                <li><a href="#">Our Blog</a></li>
+                                <li><a href="#">Shop Page</a></li>
+                                <li><a href="#">Single Product</a></li>
+                                <li><a href="#">Order Status</a></li>
+                                <li><a href="#">Coming Soon</a></li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-medium text-gray-400 mb-5">Connects</h4>
+                            <ul class="footer-link flex flex-col gap-3 text-sm text-gray-400">
+                                <li><a href="#">Terms of service</a></li>
+                                <li><a href="#">Privacy policy</a></li>
+                                <li><a href="#">Contact us</a></li>
+                                <li><a href="#">Cookie Policy</a></li>
+                                <li><a href="#">FAQ</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Separator -->
+                <div class="border-t border-gray-800"></div>
+
+                <!-- Bottom Text -->
+                <div class="text-center lg:py-7 py-4">
+                    <p class="text-gray-400 text-base font-medium py-2">Exsit SaaS © 2025 - All Rights Reserved</p>
+                </div>
+            </div>
+        </footer>
+
+        <!-- footer wrap  -->
+    </div>
+
+    <script src="dist/js/vendor.js"></script>
+    <!-- loader js -->
+    <script src="dist/js/main.js"></script>
+    <!-- Pure JS for Tabs -->
+    <script>
+        document.querySelectorAll('.accordion-header').forEach((header) => {
+            header.addEventListener('click', () => {
+            const accordionItem = header.parentElement;
+            const content = accordionItem.querySelector('.accordion-content');
+            const icon = header.querySelector('.accordion-icon');
+
+            // Collapse all
+            document.querySelectorAll('.accordion-content').forEach((el) => {
+                if (el !== content) el.classList.add('hidden');
+            });
+            document.querySelectorAll('.accordion-icon').forEach((iconEl) => {
+                if (iconEl !== icon) iconEl.classList.remove('rotate-180');
+            });
+
+            // Toggle current
+            content.classList.toggle('hidden');
+            icon.classList.toggle('rotate-180');
+            });
+        });
+        document.addEventListener('DOMContentLoaded', () => {
+            const tabs = document.querySelectorAll('[role="tab"]');
+            const panels = document.querySelectorAll('.tab-panel');
+
+            tabs.forEach(tab => {
+                tab.addEventListener('click', () => {
+                // Deactivate all tabs & hide panels
+                tabs.forEach(t => {
+                    t.classList.remove('bg-white', 'shadow');
+                    t.classList.add('text-gray-600');
+                    t.setAttribute('aria-selected', 'false');
+                });
+                panels.forEach(p => p.classList.add('hidden'));
+
+                // Activate clicked tab
+                tab.classList.add('bg-white', 'shadow');
+                tab.classList.remove('text-gray-600');
+                tab.setAttribute('aria-selected', 'true');
+
+                // Show associated panel
+                const target = document.getElementById(tab.dataset.tabTarget);
+                target.classList.remove('hidden');
+                });
+            });
+        });
+    </script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="shortcut icon" href="dist/images/logo/favicon.ico">
+    <title>Exsit - Software, SaaS & Startup HTML5 Template</title>
+    <meta name="description" content="Bootstrap Responsive Admin Web Dashboard HTML5 Template">
+    <meta name="keywords" content="html, css, bootstrap, admin template, dashboard, saas, software, responsive">
+    <meta name="author" content="Your Name or Company">
+    <meta name="theme-color" content="#ffffff">
+    <!-- MAIN CSS -->
+    <link rel="stylesheet" href="dist/main.css" />
+
+
+
+</head>
+
+<body>
+    <!-- preloader -->
+    <div class="preloader fixed inset-0 z-[9999999999] bg-white flex items-center justify-center">
+        <div class="loading-container relative w-16 h-16 rounded-full mx-auto my-10">
+            <div class="loading w-full h-full rounded-full border-2 border-transparent border-t-[#4e2fda] border-b-[#4e2fda] animate-rotate-loading origin-center transition-all duration-500 ease-in-out"></div>
+        </div>
+    </div>
+    <!-- preloader -->
+    <div id="page" class="font-dm">
+        <!-- search wrap -->
+        <div class="search-wrap w-full md:py-6 py-4 fixed top-0 left-0 z-40 bg-white -translate-y-full pointer-events-none border-b border-gray-300 shadow-[0_4px_80px_rgba(0,0,0,0.1)] transition-transform duration-400 ease-in-out">
+            <div class="max-w-screen-xl mx-auto px-3 sm:px-6 md:px-14 lg:px-14 xl:px-18 2xl:px-3 pb-0">
+                <div class="flex flex-row w-full">
+                <input type="text" placeholder="Search everythings..." class="form-control-lg h-full border-0 shadow-none text-xl pl-0 flex-1 focus:outline-none" />
+                <button class="btn btn-lg text-gray-900 border-0" id="close-search" aria-label="search">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="35" height="35" fill="currentColor" class="bi bi-x" viewBox="0 0 16 16"> <path d="M4.646 4.646a.5.5 0 0 1 .708 0L8 7.293l2.646-2.647a.5.5 0 0 1 .708.708L8.707 8l2.647 2.646a.5.5 0 0 1-.708.708L8 8.707l-2.646 2.647a.5.5 0 0 1-.708-.708L7.293 8 4.646 5.354a.5.5 0 0 1 0-.708" /> </svg>
+                </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- arrow icon -->
+        <div class="arrow-round">
+            <div class="arrow-round-wrap green">
+                <svg class="arrow-circle svg-content text-white" width="100%" height="100%" viewBox="-1 -1 102 102">
+                    <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98" />
+                </svg>
+                <div class="arrow-svg">
+                    <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" >
+                        <polyline points="18 15 12 9 6 15" />
+                    </svg>
+                </div>
+            </div>
+        </div>
+        <!-- arrow icon -->
+        <!-- header wrap -->
+        <header class="header-wrapper w-full fixed top-0 left-0 border-b border-gray-200 py-0 bg-transparent z-20 transition-all duration-300 ease-in-out">
+            <div class="menu-overlay"></div>
+            <div class="max-w-screen-xl mx-auto px-3 sm:px-6 md:px-14 lg:px-14 xl:px-18 2xl:px-3 pb-0">
+                <nav class="flex items-center justify-between w-full relative">
+                    <!-- Logo -->
+                    <a class="flex items-center lg:py-2 py-3 mr-5" href="index.html">
+                        <img src="dist/images/logo/logo.png" alt="logo" class="lg:h-10 h-9 dark:hidden" loading="eager">
+                        <img src="dist/images/logo/logo-white.png" alt="logo" class="lg:h-10 h-9 dark:flex hidden" loading="eager">
+                    </a>
+                    <!-- Menu -->
+                    <div class="menu-block ">
+                        <div class="flex items-center justify-between lg:hidden">
+                            <a href="#" class="logo-sub">
+                                <img src="dist/images/logo/logo.png" alt="logo" loading="lazy" class="h-8">
+                            </a>
+                            <div class="menu-close">
+                                <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1">
+                                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                                </svg>
+                            </div>
+                        </div>
+                        <ul class="flex flex-col lg:flex-row lg:gap-6 gap-1 font-dm lg:font-semibold font-medium text-[17px] text-gray-900">
+                            <li class="relative group nav-item-has-children">
+                                <a href="#" class="flex items-center lg:justify-normal justify-between gap-1 lg:py-8 py-2">Demo
+                                    <svg width="18" height="18" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24">
+                                        <polyline points="6 9 12 15 18 9" />
+                                    </svg>
+                                </a>
+                                <!-- Dropdown Menu -->
+                                <ul class="lg:absolute relative lg:top-full left-0 lg:py-3 lg:w-56 w-full bg-white lg:shadow-xs rounded-lg hidden lg:group-hover:block sub-menu text-base space-y-3 lg:space-y-0 lg:mt-0 mt-3 lg:mb-0 mb-3">
+                                    <li><a href="home-one.html" class="block font-medium px-4 lg:py-1 hover:translate-x-2 duration-300 transition">Tech Agency</a></li>
+                                    <li><a href="home-two.html" class="block font-medium px-4 lg:py-1 hover:translate-x-2 duration-300 transition">Startup Home</a></li>
+                                    <li><a href="home-three.html" class="block font-medium px-4 lg:py-1 hover:translate-x-2 duration-300 transition">Software Company</a></li>
+                                    <li><a href="home-four.html" class="block font-medium px-4 lg:py-1 hover:translate-x-2 duration-300 transition">Digital Agency</a></li>
+                                    <li><a href="home-five.html" class="block font-medium px-4 lg:py-1 hover:translate-x-2 duration-300 transition">Tech Company</a></li>
+                                    <li><a href="home-six.html" class="block font-medium px-4 lg:py-1hover:translate-x-2 duration-300 transition">Cloud Service</a></li>
+                                    <li><a href="home-seven.html" class="block font-medium px-4 lg:py-1 hover:translate-x-2 duration-300 transition">Data Analytic</a></li>
+                                    <li><a href="home-eight.html" class="block font-medium px-4 lg:py-1 hover:translate-x-2 duration-300 transition">FinTech Company</a></li>
+                                </ul>
+                            </li>
+                            <li class="static group nav-item-has-mega-menu">
+                                <a href="#" class="hidden items-center lg:justify-normal justify-between gap-1 lg:py-8 py-2 lg:flex">
+                                    Pages
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                        <polyline points="6 9 12 15 18 9"></polyline>
+                                    </svg>
+                                </a>
+
+                                <div class="lg:absolute relative lg:top-full left-0 w-full rounded-lg lg:bg-white lg:shadow-xs z-50 lg:hidden lg:group-hover:block mega-menu">
+                                    <div class="grid grid-cols-1 md:grid-cols-1 lg:grid-cols-5 lg:gap-6 gap-1 lg:p-6 p-0 text-base font-medium text-gray-900">
+                                        <!-- Blog Pages -->
+                                        <div>
+                                            <span class="cursor-pointer flex items-center lg:justify-normal justify-between lg:font-semibold font-medium text-gray-900 lg:py-0 py-2 lg:text-base text-[17px] lg:mb-2 mega-menu-header">
+                                                Blog Pages
+                                                <svg class="w-4 h-4 lg:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                                </svg>
+                                            </span>
+                                            <ul class="lg:space-y-2 space-y-3 lg:mt-5 mt-2 lg:pl-0 pl-4 mega-menu-sub lg:block hidden lg:mb-0 mb-3">
+                                                <li><a href="blog-1.html" class="hover:translate-x-2 duration-300 transition flex">Blog One</a></li>
+                                                <li><a href="blog-2.html" class="hover:translate-x-2 duration-300 transition flex">Blog Two</a></li>
+                                                <li><a href="blog-3.html" class="hover:translate-x-2 duration-300 transition flex">Blog Three</a></li>
+                                                <li><a href="single-blog-1.html" class="hover:translate-x-2 duration-300 transition flex">Single Blog</a></li>
+                                                <li><a href="single-blog-2.html" class="hover:translate-x-2 duration-300 transition flex">Single Blog v2</a></li>
+                                                <li><a href="terms.html" class="hover:translate-x-2 duration-300 transition flex">Terms of service</a></li>
+                                                <li><a href="privacy.html" class="hover:translate-x-2 duration-300 transition flex">Privacy policy</a></li>
+                                            </ul>
+                                        </div>
+
+                                        <!-- Special Pages -->
+                                        <div>
+                                            <span class="cursor-pointer flex items-center lg:justify-normal justify-between lg:font-semibold font-medium text-gray-900 lg:py-0 py-2 lg:text-base text-[17px] lg:mb-2 mega-menu-header">
+                                                Special Pages
+                                                <svg class="w-4 h-4 lg:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                                </svg>
+                                            </span>
+                                            <ul class="lg:space-y-2 space-y-3 lg:mt-5 mt-2 lg:pl-0 pl-4 mega-menu-sub lg:block hidden lg:mb-0 mb-3">
+                                                <li><a href="about.html" class="hover:translate-x-2 duration-300 transition flex">About</a></li>
+                                                <li><a href="about-2.html" class="hover:translate-x-2 duration-300 transition flex">About v2</a></li>
+                                                <li><a href="pricing.html" class="hover:translate-x-2 duration-300 transition flex">Pricing</a></li>
+                                                <li><a href="pricing-2.html" class="hover:translate-x-2 duration-300 transition flex">Pricing v2</a></li>
+                                                <li><a href="team.html" class="hover:translate-x-2 duration-300 transition flex">Team</a></li>
+                                                <li><a href="contact.html" class="hover:translate-x-2 duration-300 transition flex">Contact</a></li>
+                                                <li><a href="contact-v2.html" class="hover:translate-x-2 duration-300 transition flex">Contact v2</a></li>
+                                                <li><a href="changelog.html" class="hover:translate-x-2 duration-300 transition flex">Changelog</a></li>
+                                            </ul>
+                                        </div>
+
+                                        <!-- Shop Pages -->
+                                        <div>
+                                            <span class="cursor-pointer flex items-center lg:justify-normal justify-between lg:font-semibold font-medium text-gray-900 lg:py-0 py-2 lg:text-base text-[17px] lg:mb-2 mega-menu-header">
+                                                Shop Pages
+                                                <svg class="w-4 h-4 lg:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                                </svg>
+                                            </span>
+                                            <ul class="lg:space-y-2 space-y-3 lg:mt-5 mt-2 lg:pl-0 pl-4 mega-menu-sub lg:block hidden lg:mb-0 mb-3">
+                                                <li><a href="shop-1.html" class="hover:translate-x-2 duration-300 transition flex">Shop One</a></li>
+                                                <li><a href="shop-2.html" class="hover:translate-x-2 duration-300 transition flex">Shop Two</a></li>
+                                                <li><a href="single-product-1.html" class="hover:translate-x-2 duration-300 transition flex">Single Product</a></li>
+                                                <li><a href="single-product-2.html" class="hover:translate-x-2 duration-300 transition flex">Single Product v2</a></li>
+                                                <li><a href="cart.html" class="hover:translate-x-2 duration-300 transition flex">Cart</a></li>
+                                                <li><a href="cart-v2.html" class="hover:translate-x-2 duration-300 transition flex">Cart v2</a></li>
+                                                <li><a href="checkout.html" class="hover:translate-x-2 duration-300 transition flex">Checkout</a></li>
+                                                <li><a href="checkout-v2.html" class="hover:translate-x-2 duration-300 transition flex">Checkout v2</a></li>
+                                            </ul>
+                                        </div>
+
+                                        <!-- Other Pages -->
+                                        <div>
+                                            <span class="cursor-pointer flex items-center lg:justify-normal justify-between lg:font-semibold font-medium text-gray-900 lg:py-0 py-2 lg:text-base text-[17px] lg:mb-2 mega-menu-header">
+                                                Other Pages
+                                                <svg class="w-4 h-4 lg:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                                </svg>
+                                            </span>
+                                            <ul class="lg:space-y-2 space-y-3 lg:mt-5 mt-2 lg:pl-0 pl-4 mega-menu-sub lg:block hidden lg:mb-0 mb-3">
+                                                <li><a href="signin.html" class="hover:translate-x-2 duration-300 transition flex">Sign in</a></li>
+                                                <li><a href="login.html" class="hover:translate-x-2 duration-300 transition flex">Sign in v2</a></li>
+                                                <li><a href="signup.html" class="hover:translate-x-2 duration-300 transition flex">Sign up</a></li>
+                                                <li><a href="register.html" class="hover:translate-x-2 duration-300 transition flex">Sign up v2</a></li>
+                                                <li><a href="reset-password.html" class="hover:translate-x-2 duration-300 transition flex">Reset password</a></li>
+                                                <li><a href="forgot-password.html" class="hover:translate-x-2 duration-300 transition flex">Reset password v2</a></li>
+                                                <li><a href="404.html" class="hover:translate-x-2 duration-300 transition flex">404 Page</a></li>
+                                                <li><a href="coming-soon.html" class="hover:translate-x-2 duration-300 transition flex">Coming Soon</a></li>
+                                            </ul>
+                                        </div>
+
+                                        <!-- Banner -->
+                                        <div class="hidden lg:flex flex-col justify-between bg-blue-50 rounded-xl p-6">
+                                            <div>
+                                                <h4 class="text-xs font-semibold text-gray-900 uppercase tracking-widest mb-4">Explore more</h4>
+                                                <img src="dist/images/menu-right-banner-1.webp" alt="banner" class="my-3" loading="lazy">
+                                            </div>
+                                            <a href="blog-1.html" class="text-blue-600 hover:translate-x-2 duration-300 transition font-medium inline-flex items-center gap-1 text-base">
+                                            See more content
+                                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                                <line x1="7" y1="17" x2="17" y2="7"></line>
+                                                <polyline points="7 7 17 7 17 17"></polyline>
+                                            </svg>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                            <li><a class="flex items-center lg:justify-normal justify-between gap-1 lg:py-8 py-2" href="service.html">Service</a></li>
+                            <li><a class="flex items-center lg:justify-normal justify-between gap-1 lg:py-8 py-2" href="about.html">About</a></li>
+                            <li><a class="flex items-center lg:justify-normal justify-between gap-1 lg:py-8 py-2" href="contact.html">Contact</a></li>
+                        </ul>
+                        <div class="mt-auto flex flex-col lg:hidden">
+                            <a href="register.html" class="flex items-center justify-center gap-3 px-6 py-3 text-white bg-blue-600 rounded-md text-sm font-medium hover:bg-blue-700 transition-all duration-200 aos-init aos-animate"><span>Register</span></a>
+                        </div>
+                    </div>
+                    
+                    <!-- Right icon -->
+                    <div class="flex items-center space-x-4">
+                        <button aria-label="search" class="text-gray-700 p-0" id="search-btn">
+                            <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="text-gray-900"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                        </button>
+                        <!-- Dark Mode Switch -->
+                        <button id="dark-switch" aria-label="Toggle dark mode" class="flex items-center gap-2 bg-gray-100 rounded-full px-4 py-2 text-sm font-medium transition-colors duration-200 text-gray-800 dark:text-gray-100 dark:bg-gray-800">
+                            <div class="flex items-center gap-2 dark:hidden">
+                                <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                                <span>Dark</span>
+                            </div>
+                            <div class="flex items-center gap-2 hidden dark:flex">
+                                <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                                <span>Light</span>
+                            </div>
+                        </button>
+                        <a href="register.html" class="md:flex hidden items-center justify-center gap-3 px-6 py-3 text-white bg-blue-600 rounded-md text-sm font-medium hover:bg-blue-700 transition-all duration-200 aos-init aos-animate"><span>Register</span></a>
+                        <button aria-label="menu" class="mobile-menu-trigger px-0 text-gray-700 flex lg:hidden">
+                            <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="text-gray-900"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+                        </button>
+                    </div>
+                </nav>
+            </div>
+        </header>
+
+        <!-- header wrap -->
+        <!-- page title -->
+        <!-- shop content -->
+        <div class="shop-wrap lg:pt-24 pt-12 font-dm">
+            <div class="max-w-screen-xl mx-auto px-3 sm:px-6 md:px-14 lg:px-14 xl:px-18 2xl:px-3 lg:py-20 py-12">
+                <div class="grid lg:grid-cols-2 grid-cols-1 lg:gap-10 relative lg:space-y-0 space-y-5">
+                    <div class="w-full relative verticle-slider">
+                        <div class="main-slider overflow-hidden relative">
+                            <div class="splide slider-no-arrows slider-no-dots" id="main-carousel">
+                                <div class="splide__track overflow-visible">
+                                    <div class="splide__list">
+                                        <div class="splide__slide text-center bg-gray-100 mx-1 py-0 rounded-lg overflow-hidden">
+                                            <img src="dist/images/products/pl-1.jpg" alt="product" class="w-full object-cover rounded-lg max-h-[700px]">
+                                        </div>
+                                        <div class="splide__slide text-center bg-gray-100 mx-1 py-0 rounded-lg overflow-hidden">
+                                            <img src="dist/images/products/pl-2.jpg" alt="product" class="w-full object-cover rounded-lg max-h-[700px]">
+                                        </div>
+                                        <div class="splide__slide text-center bg-gray-100 mx-1 py-0 rounded-lg overflow-hidden">
+                                            <img src="dist/images/products/pl-3.jpg" alt="product" class="w-full object-cover rounded-lg max-h-[700px]">
+                                        </div>
+                                        <div class="splide__slide text-center bg-gray-100 mx-1 py-0 rounded-lg overflow-hidden">
+                                            <img src="dist/images/products/pl-4.jpg" alt="product" class="w-full object-cover rounded-lg max-h-[700px]">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>	
+                        </div>
+                        <div class="main-thumb flex flex-row absolute bottom-0 start-0 z-10 w-full justify-center">
+                            <div class="splide slider-no-arrows slider-no-dots slider-active-broder-gray w-full" id="thumbnail-carousel">
+                                <div class="splide__track overflow-visible w-full block">
+                                    <div class="splide__list justify-center flex flex-row ">
+                                        <div class="splide__slide text-center bg-gray-100 p-0 rounded-lg mb-2 w-20">
+                                            <img src="dist/images/products/pl-1.jpg" alt="product" class="w-20 inline-block rounded-lg">
+                                        </div>
+                                        <div class="splide__slide text-center bg-gray-100 p-0 rounded-lg mb-2 w-20">
+                                            <img src="dist/images/products/pl-2.jpg" alt="product" class="w-20 inline-block rounded-lg">
+                                        </div>
+                                        <div class="splide__slide text-center bg-gray-100 p-0 rounded-lg mb-2 w-20">
+                                            <img src="dist/images/products/pl-3.jpg" alt="product" class="w-20 inline-block rounded-lg">
+                                        </div>
+                                        <div class="splide__slide text-center bg-gray-100 p-0 rounded-lg mb-2 w-20">
+                                            <img src="dist/images/products/pl-4.jpg" alt="product" class="w-20 inline-block rounded-lg">
+                                        </div>                                                
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="w-full">
+                        <!-- Breadcrumb -->
+                        <div class="flex flex-row items-center gap-1 text-gray-700 font-medium text-base">
+                            <span>Home</span>
+                            <svg viewBox="0 0 24 24" width="20" height="20" class="text-gray-400">
+                                <polyline points="9 18 15 12 9 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                            <span>Product</span>
+                            <svg viewBox="0 0 24 24" width="20" height="20" class="text-gray-400">
+                                <polyline points="9 18 15 12 9 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                            <span class="text-gray-900">Camisole Shoulder Straps</span>
+                        </div>
+
+                        <!-- Review Section -->
+                        <div class="flex flex-col mt-3">
+                            <h1 class="text-4xl font-semibold text-gray-900">Camisole Shoulder Straps</h1>
+
+                            <div class="flex items-center text-orange-400 my-1 gap-[1px]">
+                                <!-- Stars -->
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                                    <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"></path>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                                    <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"></path>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                                    <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"></path>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                                    <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"></path>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                                    <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"></path>
+                                </svg>
+                                <span class="text-gray-700 text-sm font-medium ml-2 leading-6">4.5 Reviews</span>
+                            </div>
+
+                            <!-- Price -->
+                            <p class="text-xl font-semibold leading-6 pt-3 text-gray-900 align-middle items-center flex gap-2">
+                                $1,365.00 <span class="line-through text-gray-500 font-medium text-base">$1999.00</span>
+                            </p>
+
+                            <!-- Description -->
+                            <p class="text-base font-medium text-gray-700 mt-4">
+                                A wireless speaker with a dynamic acoustic performance designed to be positioned up against the wall on a shelf or side table in your home.
+                            </p>
+
+                            <!-- Size -->
+                            <div class="mt-6">
+                                <span class="font-semibold text-gray-800 text-base mb-3 inline-block">Size</span>
+                                <ul class="flex flex-row gap-2 mt-2">
+                                    <li>
+                                        <input type="radio" id="small" name="size" value="small" class="hidden peer" checked>
+                                        <label for="small" class="cursor-pointer px-4 py-3 text-base font-medium border-2 border-gray-200 text-gray-800 peer-checked:border-gray-700 rounded-md">S</label>
+                                    </li>
+                                    <li>
+                                        <input type="radio" id="medium" name="size" value="medium" class="hidden peer">
+                                        <label for="medium" class="cursor-pointer px-4 py-3 text-base font-medium border-2 border-gray-200 text-gray-800 peer-checked:border-gray-700 rounded-md">M</label>
+                                    </li>
+                                    <li>
+                                        <input type="radio" id="large" name="size" value="large" class="hidden peer">
+                                        <label for="large" class="cursor-pointer px-4 py-3 text-base font-medium border-2 border-gray-200 text-gray-800 peer-checked:border-gray-700 rounded-md">L</label>
+                                    </li>
+                                    <li>
+                                        <input type="radio" id="xlarge" name="size" value="xlarge" class="hidden peer">
+                                        <label for="xlarge" class="cursor-pointer px-4 py-3 text-base font-medium border-2 border-gray-200 text-gray-800 peer-checked:border-gray-700 rounded-md">XL</label>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <!-- Color -->
+                            <div class="mt-10">
+                                <span class="font-semibold text-gray-800 text-base mb-3 inline-block">Color</span>
+                                <ul class="flex flex-row gap-2">
+                                    <li>
+                                        <input type="radio" id="red" name="color" value="red" class="hidden peer">
+                                        <label for="red" class="flex items-center justify-center w-12 h-12 rounded-full peer-checked:border-gray-800 border border-gray-200">
+                                        <span class="w-12 h-12 rounded-full bg-green-500 block"></span>
+                                        </label>
+                                    </li>
+                                    <li>
+                                        <input type="radio" id="blue" name="color" value="blue" class="hidden peer">
+                                        <label for="blue" class="flex items-center justify-center w-12 h-12 rounded-full peer-checked:border-gray-800 border border-gray-200">
+                                        <span class="w-12 h-12 rounded-full bg-blue-600 block"></span>
+                                        </label>
+                                    </li>
+                                    <li>
+                                        <input type="radio" id="cyan" name="color" value="cyan" class="hidden peer">
+                                        <label for="cyan" class="flex items-center justify-center w-12 h-12 rounded-full peer-checked:border-gray-800 border border-gray-200">
+                                        <span class="w-12 h-12 rounded-full bg-cyan-400 block"></span>
+                                        </label>
+                                    </li>
+                                    <li>
+                                        <input type="radio" id="gray" name="color" value="gray" class="hidden peer">
+                                        <label for="gray" class="flex items-center justify-center w-12 h-12 rounded-full peer-checked:border-gray-800 border border-gray-200">
+                                        <span class="w-12 h-12 rounded-full bg-gray-600 block"></span>
+                                        </label>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <!-- Quantity -->
+                            <div class="mt-6">
+                                <span class="font-semibold text-gray-800 text-base mb-2 inline-block">Quantity</span>
+                                <div class="flex gap-2 mt-2 max-w-md">
+                                <select class="w-20 text-base font-medium border border-gray-300 rounded px-2 py-1">
+                                    <option>1</option>
+                                    <option>2</option>
+                                    <option>3</option>
+                                    <option>4</option>
+                                    <option>5</option>
+                                </select>
+                                <div class="flex flex-grow gap-2">
+                                    <button class="flex-grow text-white bg-blue-600 hover:bg-blue-600 rounded-md px-4 py-3 font-medium text-base">Add Cart</button>
+                                    <button class="bg-red-600 hover:bg-red-700 text-white rounded-md px-3 py-2">
+                                    <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="text-white"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product Info -->
+                        <div class="mt-8 flex flex-col gap-1 text-sm">
+                            <p class="flex items-center gap-2 text-gray-700">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-truck" viewBox="0 0 16 16">
+                                <path d="M0 3.5A1.5 1.5 0 0 1 1.5 2h9A1.5 1.5 0 0 1 12 3.5V5h1.02a1.5 1.5 0 0 1 1.17.563l1.481 1.85a1.5 1.5 0 0 1 .329.938V10.5a1.5 1.5 0 0 1-1.5 1.5H14a2 2 0 1 1-4 0H5a2 2 0 1 1-3.998-.085A1.5 1.5 0 0 1 0 10.5zm1.294 7.456A2 2 0 0 1 4.732 11h5.536a2 2 0 0 1 .732-.732V3.5a.5.5 0 0 0-.5-.5h-9a.5.5 0 0 0-.5.5v7a.5.5 0 0 0 .294.456M12 10a2 2 0 0 1 1.732 1h.768a.5.5 0 0 0 .5-.5V8.35a.5.5 0 0 0-.11-.312l-1.48-1.85A.5.5 0 0 0 13.02 6H12zm-9 1a1 1 0 1 0 0 2 1 1 0 0 0 0-2m9 0a1 1 0 1 0 0 2 1 1 0 0 0 0-2"></path>
+                            </svg>
+                            <span class="text-gray-900 font-medium text-base">Estimated delivery:</span> within 2 days delivery
+                            </p>
+                            <p class="flex items-center gap-2 text-gray-700">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-box-seam" viewBox="0 0 16 16">
+                                <path d="M8.186 1.113a.5.5 0 0 0-.372 0L1.846 3.5l2.404.961L10.404 2zm3.564 1.426L5.596 5 8 5.961 14.154 3.5zm3.25 1.7-6.5 2.6v7.922l6.5-2.6V4.24zM7.5 14.762V6.838L1 4.239v7.923zM7.443.184a1.5 1.5 0 0 1 1.114 0l7.129 2.852A.5.5 0 0 1 16 3.5v8.662a1 1 0 0 1-.629.928l-7.185 2.874a.5.5 0 0 1-.372 0L.63 13.09a1 1 0 0 1-.63-.928V3.5a.5.5 0 0 1 .314-.464z"></path>
+                            </svg>
+                            <span class="text-gray-900 font-medium text-base">Free Shipping on 799</span> and above. Just for you
+                            </p>
+                        </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- shop content -->
+        <!-- related products -->
+        <div class="related-products lg:pb-20 pb-12">
+            <div class="max-w-screen-xl mx-auto px-3 sm:px-6 md:px-14 lg:px-14 xl:px-18 2xl:px-3">
+                <div class="flex justify-center lg:mb-16 mb-10">
+                    <h2 class="lg:text-4xl text-3xl font-semibold text-gray-900 mb-6">Related Products</h2>
+                </div>
+                <div class="products-items shop-list">
+                    <!-- slider -->
+                    <div class="splide slider-no-dots slider-arrows-white four-slider" id="related-product">
+                        <div class="splide__track">
+                            <div class="splide__list">                                    
+                                <div class="splide__slide me-3">
+                                    <div class="flex flex-col gap-2">
+                                        <!-- product image -->
+                                        <div class="relative overflow-hidden rounded-xl bg-[linear-gradient(to_bottom,#f1f1f1,#e2e2e2)] dark:bg-gray-900 dark:bg-image-none">
+                                            <div class="absolute top-3 left-3 z-10 bg-green-600 text-white text-xs font-medium py-1 px-2 rounded-md">
+                                            22% OFF
+                                            </div>
+                                            <a href="single-product-1.html" class="group block relative">
+                                            <div class="img-one">
+                                                <img src="dist/images/products/product-1.webp" alt="product" class="rounded-xl overflow-hidden transition-opacity duration-300 group-hover:opacity-0">
+                                            </div>
+                                            <div class="img-two absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                                                <img src="dist/images/products/product-2.webp" alt="product" class="rounded-xl overflow-hidden">
+                                            </div>
+                                            </a>
+                                        </div>
+                                        <!-- product content -->
+                                        <div class="mb-2">
+                                            <span class="block text-xl font-semibold text-gray-900 mb-0">Camisole Shoulder Straps </span>
+                                            <p class="text-sm font-medium text-gray-500 mt-[2px] mb-2">Dye Shirt Style Top</p>
+                                            <p class="text-lg font-semibold text-gray-800 pt-1">
+                                            $1,365.00
+                                            <span class="line-through text-sm text-gray-500 font-medium ml-2">$1,999.00</span>
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- shop wrap -->
+                                <div class="splide__slide me-3">
+                                    <div class="flex flex-col gap-2">
+                                        <!-- product image -->
+                                        <div class="relative overflow-hidden rounded-xl bg-[linear-gradient(to_bottom,#f1f1f1,#e2e2e2)] dark:bg-gray-900 dark:bg-image-none">
+                                            <div class="absolute top-3 left-3 z-10 bg-green-600 text-white text-xs font-medium py-1 px-2 rounded-md">
+                                            22% OFF
+                                            </div>
+                                            <a href="single-product-1.html" class="group block relative">
+                                            <div class="img-one">
+                                                <img src="dist/images/products/product-3.webp" alt="product" class="rounded-xl overflow-hidden transition-opacity duration-300 group-hover:opacity-0">
+                                            </div>
+                                            <div class="img-two absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                                                <img src="dist/images/products/product-4.webp" alt="product" class="rounded-xl overflow-hidden">
+                                            </div>
+                                            </a>
+                                        </div>
+                                        <!-- product content -->
+                                        <div class="mb-2">
+                                            <span class="block text-xl font-semibold text-gray-900 mb-0">Mango Cotton Printed Top</span>
+                                            <p class="text-sm font-medium text-gray-500 mt-[2px] mb-2">Sleeves Empire Top</p>
+                                            <p class="text-lg font-semibold text-gray-800 pt-1">
+                                            $1,365.00
+                                            <span class="line-through text-sm text-gray-500 font-medium ml-2">$1,999.00</span>
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- shop wrap -->
+                                <div class="splide__slide me-3">
+                                    <div class="flex flex-col gap-2">
+                                        <!-- product image -->
+                                        <div class="relative overflow-hidden rounded-xl bg-[linear-gradient(to_bottom,#f1f1f1,#e2e2e2)] dark:bg-gray-900 dark:bg-image-none">
+                                            <div class="absolute top-3 left-3 z-10 bg-green-600 text-white text-xs font-medium py-1 px-2 rounded-md">
+                                            20% OFF
+                                            </div>
+                                            <a href="single-product-1.html" class="group block relative">
+                                            <div class="img-one">
+                                                <img src="dist/images/products/product-5.webp" alt="product" class="rounded-xl overflow-hidden transition-opacity duration-300 group-hover:opacity-0">
+                                            </div>
+                                            <div class="img-two absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                                                <img src="dist/images/products/product-6.webp" alt="product" class="rounded-xl overflow-hidden">
+                                            </div>
+                                            </a>
+                                        </div>
+                                        <!-- product content -->
+                                        <div class="mb-2">
+                                            <span class="block text-xl font-semibold text-gray-900 mb-0">Typographic Print T-shirt </span>
+                                            <p class="text-sm font-medium text-gray-500 mt-[2px] mb-2">Neck Puff Sleeve</p>
+                                            <p class="text-lg font-semibold text-gray-800 pt-1">
+                                            $1,365.00
+                                            <span class="line-through text-sm text-gray-500 font-medium ml-2">$1,999.00</span>
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- shop wrap -->
+                                <div class="splide__slide me-3">
+                                    <div class="flex flex-col gap-2">
+                                        <!-- product image -->
+                                        <div class="relative overflow-hidden rounded-xl bg-[linear-gradient(to_bottom,#f1f1f1,#e2e2e2)] dark:bg-gray-900 dark:bg-image-none">
+                                            <div class="absolute top-3 left-3 z-10 bg-green-600 text-white text-xs font-medium py-1 px-2 rounded-md">
+                                            14% OFF
+                                            </div>
+                                            <a href="single-product-1.html" class="group block relative">
+                                            <div class="img-one">
+                                                <img src="dist/images/products/product-7.webp" alt="product" class="rounded-xl overflow-hidden transition-opacity duration-300 group-hover:opacity-0">
+                                            </div>
+                                            <div class="img-two absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                                                <img src="dist/images/products/product-8.webp" alt="product" class="rounded-xl overflow-hidden">
+                                            </div>
+                                            </a>
+                                        </div>
+                                        <!-- product content -->
+                                        <div class="mb-2">
+                                            <span class="block text-xl font-semibold text-gray-900 mb-0">Non-Padded T-Shirt Bras </span>
+                                            <p class="text-sm font-medium text-gray-500 mt-[2px] mb-2">Printed Cotton Shirt</p>
+                                            <p class="text-lg font-semibold text-gray-800 pt-1">
+                                            $1,365.00
+                                            <span class="line-through text-sm text-gray-500 font-medium ml-2">$1,999.00</span>
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- shop wrap -->
+                                <div class="splide__slide me-3">
+                                    <div class="flex flex-col gap-2">
+                                        <!-- product image -->
+                                        <div class="relative overflow-hidden rounded-xl bg-[linear-gradient(to_bottom,#f1f1f1,#e2e2e2)] dark:bg-gray-900 dark:bg-image-none">
+                                            <div class="absolute top-3 left-3 z-10 bg-red-600 text-white text-xs font-medium py-1 px-2 rounded-md">
+                                            Trending
+                                            </div>
+                                            <a href="single-product-1.html" class="group block relative">
+                                            <div class="img-one">
+                                                <img src="dist/images/products/product-9.webp" alt="product" class="rounded-xl overflow-hidden transition-opacity duration-300 group-hover:opacity-0">
+                                            </div>
+                                            <div class="img-two absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                                                <img src="dist/images/products/product-2.webp" alt="product" class="rounded-xl overflow-hidden">
+                                            </div>
+                                            </a>
+                                        </div>
+                                        <!-- product content -->
+                                        <div class="mb-2">
+                                            <span class="block text-xl font-semibold text-gray-900 mb-0">Slim-Fit Tank Top </span>
+                                            <p class="text-sm font-medium text-gray-500 mt-[2px] mb-2">Dye Shirt Style Top</p>
+                                            <p class="text-lg font-semibold text-gray-800 pt-1">
+                                            $1,365.00
+                                            <span class="line-through text-sm text-gray-500 font-medium ml-2">$1,999.00</span>
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- cta wrapper -->
+        <div class="lg:py-24 py-12 relative overflow-hidden bg-home-one-gradient-banner font-dm">
+            <img src="dist/images/svg/svg-diagram-1.png" alt="diagram" class="absolute left-0 -top-8 hidden lg:block w-[250px] dark:opacity-[0.25]" loading="lazy">
+            <img src="dist/images/svg/svg-diagram-1.png" alt="diagram" class="absolute right-0 bottom-5 hidden lg:block w-[250px] rotate-180 dark:opacity-[0.25]" loading="lazy">
+            <div class="max-w-screen-xl mx-auto px-3 sm:px-6 md:px-14 lg:px-14 xl:px-18 2xl:px-3 pb-0 lg:py-4 py-0">            
+                <div class="flex flex-col items-center text-center font-dm xl:w-1/2 lg:w-2/3 mx-auto">
+                    <h2 class="lg:text-5xl md:text-4xl text-3xl font-semibold tracking-tighter text-gray-900 mb-4" data-aos="fade-up" data-aos-duration="200">
+                        Customers who rely on our expertise — honest review.
+                    </h2>
+                    <p class="text-gray-600 text-lg font-medium max-w-xl lg:px-4 px-0" data-aos="fade-up" data-aos-duration="300">
+                        More balanced you — and works tirelessly to help you get there.
+                    </p>
+                </div>
+
+                <div class="flex flex-col sm:flex-row justify-center gap-3 pt-6">
+                    <a href="pricing-2.html"
+                        class="inline-flex items-center justify-center gap-2 px-6 py-3 text-white text-base font-medium bg-blue-600 hover:bg-blue-700 rounded-lg transition duration-300"
+                        data-aos="zoom-in" data-aos-duration="400">
+                        <span>Start trial for 14 days</span>
+                        <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2"
+                            fill="none" stroke-linecap="round" stroke-linejoin="round" class="text-white">
+                        <line x1="7" y1="17" x2="17" y2="7"></line>
+                        <polyline points="7 7 17 7 17 17"></polyline>
+                        </svg>
+                    </a>
+                    <a href="about.html"
+                        class="inline-flex items-center justify-center px-6 py-3 text-gray-100 bg-gray-900 hover:bg-gray-800 rounded-lg text-base font-medium transition duration-300"
+                        data-aos="zoom-in" data-aos-duration="600">
+                        <span>Discover more</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <!-- cta wrapper -->
+        
+        <!-- footer wrap  -->
+        <footer class="bg-gray-900 text-gray-100 font-dm footer-wrap">
+            <div class="max-w-screen-xl mx-auto px-3 sm:px-6 md:px-14 lg:px-14 xl:px-18 2xl:px-3 pb-0">
+                <!-- Top Section -->
+                <div class="flex flex-wrap gap-y-4 footer-wrap-top lg:py-14 py-6">
+                    <!-- Logo -->
+                    <div class="flex items-center w-full 2xl:w-3/6 xl:w-1/3 lg:w-1/3">
+                        <a href="index.html" class="inline-block relative">
+                            <img src="dist/images/logo/logo-white.png" alt="logo" class="h-10 w-auto" loading="lazy" />
+                        </a>
+                    </div>
+
+                    <!-- Contact Info -->
+                    <div class="w-full 2xl:w-3/6 xl:w-2/3 lg:w-2/3">
+                        <div class="flex flex-wrap gap-y-3">
+                            <!-- Phone -->
+                                <div class="flex flex-row gap-3 items-center w-full md:w-1/2">
+                                    <div class="bg-gray-800 p-3 rounded-full">
+                                        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" class="text-white"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                                    </div>
+                                    <div>
+                                        <p class="text-2xl font-semibold mb-0">+98 (7765) 3422</p>
+                                        <p class="text-base font-medium text-gray-400">Speak with our team</p>
+                                    </div>
+                                </div>
+
+                                <!-- Email -->
+                                <div class="flex flex-row gap-3 items-center w-full md:w-1/2">
+                                    <div class="bg-gray-800 p-3 rounded-full">
+                                        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" class="text-white"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                                    </div>
+                                    <div>
+                                        <p class="text-2xl font-semibold mb-0">chat@uitheme.shop</p>
+                                        <p class="text-base font-medium text-gray-400">Chat with our team</p>
+                                    </div>
+                                </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Separator -->
+                <div class="border-t border-gray-800 my-0"></div>
+
+                <!-- Newsletter + Links -->
+                <div class="grid lg:grid-cols-2 lg:gap-24 gap-y-16 footer-wrap-content">
+                    <!-- Newsletter -->
+                    <div class="lg:border-r border-gray-800 max-w-md">
+                        <h3 class="lg:text-[32px] md:text-3xl text-2xl font-medium mb-2">Our newsletter delivers fresh updates to your inbox</h3>
+                        <p class="text-gray-400 mb-5">A weekly digest of latest news, articles and resources</p>
+                        <div class="flex flex-col sm:flex-row gap-3 mt-2 mb-4">
+                            <input type="email" placeholder="Enter email address." class="flex-1 px-4 py-3 rounded-md text-gray-900 text-sm w-full" />
+                            <button class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-md transition">Subscribe</button>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <p class="text-gray-400 text-sm">Follow us:</p>
+                            <ul class="flex gap-3 ml-2">
+                                <li>
+                                    <a href="#" aria-label="facebook">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-facebook text-gray-300" viewBox="0 0 16 16">
+                                            <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"/>
+                                        </svg>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" aria-label="linkedin">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-linkedin text-gray-300" viewBox="0 0 16 16">
+                                        <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/>
+                                        </svg>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" aria-label="twitch">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-twitch text-gray-300" viewBox="0 0 16 16">
+                                            <path d="M3.857 0 1 2.857v10.286h3.429V16l2.857-2.857H9.57L14.714 8V0zm9.714 7.429-2.285 2.285H9l-2 2v-2H4.429V1.143h9.142z"/>
+                                            <path d="M11.857 3.143h-1.143V6.57h1.143zm-3.143 0H7.571V6.57h1.143z"/>
+                                        </svg>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" aria-label="twitter">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-twitter-x text-gray-300" viewBox="0 0 16 16">
+                                            <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z"/>
+                                        </svg>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Footer Links -->
+                    <div class="grid grid-cols-3 sm:grid-cols-3 gap-6">
+                        <div>
+                            <h4 class="text-lg font-medium text-gray-400 mb-5">Pages</h4>
+                            <ul class="footer-link flex flex-col gap-3 text-sm text-gray-400">
+                                <li><a href="#">Who We Are</a></li>
+                                <li><a href="#">Our Service</a></li>
+                                <li><a href="#">Affordable Pricing</a></li>
+                                <li><a href="#">Our Members</a></li>
+                                <li><a href="#">Explore Career</a></li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-medium text-gray-400 mb-5">Company</h4>
+                            <ul class="footer-link flex flex-col gap-3 text-sm text-gray-400">
+                                <li><a href="#">Our Blog</a></li>
+                                <li><a href="#">Shop Page</a></li>
+                                <li><a href="#">Single Product</a></li>
+                                <li><a href="#">Order Status</a></li>
+                                <li><a href="#">Coming Soon</a></li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-medium text-gray-400 mb-5">Connects</h4>
+                            <ul class="footer-link flex flex-col gap-3 text-sm text-gray-400">
+                                <li><a href="#">Terms of service</a></li>
+                                <li><a href="#">Privacy policy</a></li>
+                                <li><a href="#">Contact us</a></li>
+                                <li><a href="#">Cookie Policy</a></li>
+                                <li><a href="#">FAQ</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Separator -->
+                <div class="border-t border-gray-800"></div>
+
+                <!-- Bottom Text -->
+                <div class="text-center lg:py-7 py-4">
+                    <p class="text-gray-400 text-base font-medium py-2">Exsit SaaS © 2025 - All Rights Reserved</p>
+                </div>
+            </div>
+        </footer>
+
+        <!-- footer wrap  -->
+    </div>
+
+    <script src="dist/js/vendor.js"></script>
+    <!-- loader js -->
+    <script src="dist/js/main.js"></script>
+
+
+</body>
+
+</html>
